@@ -6,6 +6,5 @@ set -o errexit
 pip install -r requirements.txt
 python manage.py collectstatic --no-input
 python manage.py migrate --no-input
-python manage.py upgrade_content   # v4 → v6 (12 сэдэв); нэг удаа л ажиллана
 python manage.py seed_initial
 python manage.py ensure_superuser

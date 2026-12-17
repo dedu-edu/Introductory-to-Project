@@ -17,17 +17,7 @@ class TermTests(TestCase):
         method = next(t for t in terms if t["term_en"] == "method")
         self.assertEqual(method["anchor"], "term-method")
         self.assertIn("function", method["see_also"])
-        self.assertIn("lists/list", [p["path"] for p in method["pages"]])
-
-    def test_new_topic_terms_and_hidden_oop_terms(self):
-        names = {t["term_en"]: t for t in self.client.get("/api/terms").json()}
-        self.assertIn("files-json/files", [p["path"] for p in names["json"]["pages"]])
-        self.assertIn("nested loop", names["loop"]["see_also"])
-        for hidden in ["inheritance", "self", "class"]:
-            self.assertNotIn(hidden, names)
-        for term in names.values():
-            self.assertTrue(term["pages"], term["term_en"])
-            self.assertTrue(set(term["see_also"]) <= set(names), term["term_en"])
+        self.assertIn("builtins/list", [p["path"] for p in method["pages"]])
 
     def test_term_en_must_be_lowercase(self):
         with self.assertRaises(ValidationError):

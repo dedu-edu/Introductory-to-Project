@@ -1,0 +1,36 @@
+.pages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.2rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.pages a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  height: 100%;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.pages a:hover {
+  border-color: var(--gold);
+}
+
+.pages strong {
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.pages em {
+  margin-top: auto;
+  font-style: normal;
+  font-size: 0.8rem;
+}

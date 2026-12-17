@@ -1,0 +1,25 @@
+.trigger:global(.icon-button) {
+  display: none;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgb(0 0 0 / 0.4);
+}
+
+.panel {
+  width: min(20rem, 86vw);
+  height: 100%;
+  padding: 0.75rem;
+  overflow-y: auto;
+  background: var(--bg);
+  box-shadow: 4px 0 24px rgb(0 0 0 / 0.2);
+}
+
+@media (max-width: 960px) {
+  .trigger:global(.icon-button) {
+    display: inline-flex;
+  }
+}

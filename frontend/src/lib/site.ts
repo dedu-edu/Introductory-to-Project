@@ -2,7 +2,7 @@
 export const SITE = {
   name: "Python Монгол лавлах",
   description:
-    "Python-ийн суурь 12 сэдэв — тоо, нөхцөл, давталт, str, list, dict, функц, алдаа, файл, тест — Монгол хэлээр, ажилладаг жишээтэй",
+    "Python-ийн str, list, dict, built-in функц, класс ба OOP-ийг Монгол хэлээр, ажилладаг жишээтэй тайлбарласан лавлах",
   contactEmail: "Hosoointernet1@gmail.com",
   officialDocs: "https://docs.python.org/3/",
 } as const;

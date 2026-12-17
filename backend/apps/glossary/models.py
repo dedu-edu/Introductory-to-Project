@@ -28,8 +28,3 @@ class Term(models.Model):
     def clean(self) -> None:
         if self.term_en != self.term_en.lower():
             raise ValidationError({"term_en": "Англи нэрийг жижиг үсгээр бичнэ."})
-
-
-def visible_terms():
-    """Ядаж нэг нийтэлсэн хуудастай нэр томьёо. Нуусан бүлгийн (OOP) нэр томьёо толь, хайлтад гарахгүй."""
-    return Term.objects.filter(pages__is_published=True).distinct()

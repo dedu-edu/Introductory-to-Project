@@ -67,4 +67,4 @@ export type SearchHit = {
 
 export type SearchResponse = { query: string; count: number; results: SearchHit[]; detail?: string };
 
-export type Stats = { entries: number; topics: number; terms: number; examples: number };
+export type Stats = { entries: number; oop_pages: number; terms: number; examples: number };

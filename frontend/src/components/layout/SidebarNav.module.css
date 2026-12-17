@@ -1,0 +1,38 @@
+.nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.group {
+  margin-top: 1.1rem;
+}
+
+.heading {
+  display: block;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.link {
+  display: block;
+  padding: 0.38rem 0.75rem;
+  border-radius: 7px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--ink);
+  background: var(--code-bg);
+}
+
+.link[aria-current="page"] {
+  color: light-dark(#8a5a00, var(--gold));
+  background: var(--gold-soft);
+  font-weight: 600;
+}

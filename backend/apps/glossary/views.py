@@ -1,6 +1,6 @@
 from rest_framework.generics import ListAPIView
 
-from .models import visible_terms
+from .models import Term
 from .serializers import TermSerializer
 
 
@@ -9,6 +9,4 @@ class TermListView(ListAPIView):
 
     serializer_class = TermSerializer
     pagination_class = None
-
-    def get_queryset(self):
-        return visible_terms().prefetch_related("see_also__pages", "pages__section")
+    queryset = Term.objects.prefetch_related("see_also", "pages__section")
