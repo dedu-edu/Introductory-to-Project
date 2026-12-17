@@ -1,0 +1,274 @@
+{% load static %}<!DOCTYPE html>
+{# Django админы нэвтрэх хуудас — видео арын дэвсгэртэй. Форм нь Django-ийн стандарт AuthenticationForm. #}
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Админ нэвтрэх · Python Монгол лавлах</title>
+  <style>
+    :root {
+      --navy: #0a1a2e;
+      --cyan: #4fd1ff;
+      --gold: #f2c230;
+      --ink: #e9f2fb;
+      --muted: #9fb3c8;
+      --err: #ff7b7b;
+      --mono: ui-monospace, "Cascadia Code", Consolas, "DejaVu Sans Mono", monospace;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      padding: 1.25rem;
+      background: var(--navy) url("{% static 'admin_login/code-bg-poster.jpg' %}") center / cover no-repeat;
+      color: var(--ink);
+      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    /* ---- Видео ба давхарга ---- */
+    .bg-video {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -3;
+      filter: saturate(1.15) contrast(1.05);
+    }
+    .bg-tint {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(ellipse at 50% 45%, rgb(10 26 46 / 0.2), rgb(5 12 24 / 0.82) 72%),
+        linear-gradient(180deg, rgb(10 26 46 / 0.35), rgb(5 12 24 / 0.6));
+    }
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background-image:
+        linear-gradient(rgb(79 209 255 / 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(79 209 255 / 0.06) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+    }
+    .bg-grid::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 120px;
+      background: linear-gradient(180deg, transparent, rgb(79 209 255 / 0.12), transparent);
+      animation: scan 6s linear infinite;
+    }
+    @keyframes scan { from { top: -120px; } to { top: 100%; } }
+
+    /* ---- Нэвтрэх карт ---- */
+    .card {
+      position: relative;
+      width: min(26rem, 100%);
+      padding: 2.25rem 2rem 1.75rem;
+      border-radius: 18px;
+      background: rgb(8 20 36 / 0.62);
+      backdrop-filter: blur(14px) saturate(1.2);
+      -webkit-backdrop-filter: blur(14px) saturate(1.2);
+      box-shadow: 0 0 0 1px rgb(79 209 255 / 0.25), 0 0 40px rgb(79 209 255 / 0.15), 0 30px 80px rgb(0 0 0 / 0.5);
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(135deg, var(--cyan), transparent 40%, transparent 60%, var(--gold));
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin-bottom: 1.6rem;
+    }
+    .brand svg { flex: none; filter: drop-shadow(0 0 8px rgb(242 194 48 / 0.6)); }
+    .brand strong { display: block; font-size: 1.05rem; }
+    .brand span { display: block; font-size: 0.82rem; color: var(--muted); }
+    h1 {
+      margin: 0 0 0.3rem;
+      font-size: 1.9rem;
+      line-height: 1.1;
+      background: linear-gradient(90deg, #ffffff, var(--cyan));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .lead { margin: 0 0 1.5rem; color: var(--muted); font-size: 0.95rem; }
+
+    label { display: block; margin: 0 0 0.35rem; font-size: 0.88rem; font-weight: 600; }
+    .field { margin-bottom: 1rem; }
+    input[type="text"], input[type="password"] {
+      width: 100%;
+      min-height: 48px;
+      padding: 0.7rem 0.9rem;
+      border: 1px solid rgb(159 179 200 / 0.35);
+      border-radius: 10px;
+      background: rgb(3 10 20 / 0.55);
+      color: var(--ink);
+      font: inherit;
+      font-size: 16px;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    input:focus {
+      outline: none;
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgb(79 209 255 / 0.25), 0 0 18px rgb(79 209 255 / 0.25);
+    }
+    button {
+      width: 100%;
+      min-height: 50px;
+      margin-top: 0.4rem;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, var(--cyan), #3b82f6);
+      color: #041222;
+      font: inherit;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 0 24px rgb(79 209 255 / 0.35);
+      transition: transform 0.1s, box-shadow 0.15s;
+    }
+    button:hover { box-shadow: 0 0 34px rgb(79 209 255 / 0.55); }
+    button:active { transform: translateY(1px); }
+    button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+    .errors {
+      margin: 0 0 1rem;
+      padding: 0.7rem 0.9rem;
+      border: 1px solid rgb(255 123 123 / 0.5);
+      border-radius: 10px;
+      background: rgb(80 10 20 / 0.45);
+      color: var(--err);
+      font-size: 0.92rem;
+    }
+    .errors p { margin: 0; }
+
+    .foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-top: 1.4rem;
+      font-size: 0.82rem;
+    }
+    .foot a { color: var(--muted); text-decoration: none; }
+    .foot a:hover { color: var(--cyan); }
+    .status { font-family: var(--mono); color: var(--muted); }
+    .status::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-right: 0.45rem;
+      border-radius: 50%;
+      background: #3fb950;
+      box-shadow: 0 0 10px #3fb950;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse { 50% { opacity: 0.35; } }
+
+    .typed {
+      margin: 0 0 1.4rem;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--cyan);
+      white-space: nowrap;
+      overflow: hidden;
+      border-right: 2px solid var(--cyan);
+      width: 0;
+      animation: type 2.4s steps(32) 0.4s forwards, caret 0.8s step-end infinite;
+    }
+    @keyframes type { to { width: min(32ch, 100%); } }
+    @keyframes caret { 50% { border-color: transparent; } }
+
+    @media (max-width: 480px) {
+      .card { padding: 1.75rem 1.25rem 1.4rem; }
+      h1 { font-size: 1.6rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bg-video { display: none; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .typed { width: auto; border-right: none; }
+    }
+  </style>
+</head>
+<body>
+  <video class="bg-video" autoplay muted loop playsinline preload="auto"
+         poster="{% static 'admin_login/code-bg-poster.jpg' %}" aria-hidden="true">
+    <source src="{% static 'admin_login/code-bg.mp4' %}" type="video/mp4">
+  </video>
+  <div class="bg-tint" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <main class="card">
+    <div class="brand">
+      <svg width="40" height="40" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#143c66"/>
+        <path d="M8 9h6a3 3 0 0 1 3 3v11a2.5 2.5 0 0 0-2.5-2.5H8zM24 9h-6a3 3 0 0 0-3 3v11a2.5 2.5 0 0 1 2.5-2.5H24z"
+              fill="none" stroke="#f2c230" stroke-width="2" stroke-linejoin="round"/>
+      </svg>
+      <div>
+        <strong>Python Монгол лавлах</strong>
+        <span>Агуулгын удирдлага</span>
+      </div>
+    </div>
+
+    <h1>Админ нэвтрэх</h1>
+    <p class="lead">Тайлбар, method, жишээ, нэр томьёог нэмэх, засах, устгах.</p>
+    <p class="typed" aria-hidden="true">&gt; python manage.py runserver ✓</p>
+
+    {% if form.errors %}
+      <div class="errors" role="alert">
+        {% if form.non_field_errors %}
+          {% for error in form.non_field_errors %}<p>{{ error }}</p>{% endfor %}
+        {% else %}
+          <p>Хэрэглэгчийн нэр, нууц үгээ шалгаад дахин оролдоно уу.</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if user.is_authenticated %}
+      <div class="errors" role="alert">
+        <p>Та {{ user.get_username }} нэрээр нэвтэрсэн ч энэ хуудсанд хандах эрхгүй байна. Өөр бүртгэлээр нэвтэрнэ үү.</p>
+      </div>
+    {% endif %}
+
+    <form action="{{ app_path }}" method="post" id="login-form" novalidate>
+      {% csrf_token %}
+      <div class="field">
+        <label for="id_username">Хэрэглэгчийн нэр</label>
+        <input type="text" name="username" id="id_username" autocomplete="username" autocapitalize="none"
+               autofocus required maxlength="150" value="{{ form.username.value|default_if_none:'' }}">
+      </div>
+      <div class="field">
+        <label for="id_password">Нууц үг</label>
+        <input type="password" name="password" id="id_password" autocomplete="current-password" required>
+      </div>
+      <input type="hidden" name="next" value="{{ next }}">
+      <button type="submit">Нэвтрэх</button>
+    </form>
+
+    <div class="foot">
+      <span class="status">Систем онлайн</span>
+      {% if site_url %}<a href="{{ site_url }}">← Сайт руу буцах</a>{% endif %}
+    </div>
+  </main>
+</body>
+</html>

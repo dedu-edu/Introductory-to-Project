@@ -1,0 +1,2 @@
+# Windows дээр ч shell скрипт LF мөрийн төгсгөлтэй байна (Render дээр ажиллахын тулд)
+*.sh text eol=lf

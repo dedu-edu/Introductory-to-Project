@@ -1,0 +1,40 @@
+# Render Blueprint — Django API (backend/). Render → New → Blueprint → энэ репо.
+# Нууц утгуудыг (sync: false) Render үүсгэх үед асууна; Git-д хэзээ ч бичихгүй.
+# Дараа нь өөрчлөх бол: Render → pydocs-api → Environment → утгыг засаад Save (автоматаар дахин deploy хийнэ).
+services:
+  - type: web
+    name: pydocs-api
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: bash build.sh
+    startCommand: gunicorn config.wsgi --workers 2 --timeout 120
+    healthCheckPath: /api/health
+    envVars:
+      # [Supabase-аас авна] Supabase → төсөл → дээд талын "Connect" товч →
+      #   "Session pooler" (порт 5432) → URI-г хуулна → [YOUR-PASSWORD]-ийг (хаалттай нь)
+      #   төсөл үүсгэхдээ өгсөн нууц үгээр солино.
+      #   Нууц үгээ мартсан бол: Project Settings → Database → Reset database password.
+      #   Нууц үгэнд @ # / : тэмдэг байвал хаяг эвдэрнэ — зөвхөн үсэг, тоо ашиглах нь амар.
+      #   "Direct connection" БИШ — Render IPv6 дэмждэггүй.
+      - key: DATABASE_URL
+        sync: false
+      # [Өөрөө сонгоно] Админы нэвтрэх нэр, жишээ нь admin. Build үед нэг удаа үүснэ.
+      - key: DJANGO_SUPERUSER_USERNAME
+        sync: false
+      # [Өөрөө сонгоно] Админы нууц үг — урт, хүчтэй байх. Энэ нэрээр хэрэглэгч аль хэдийн
+      #   байвал дахин өөрчлөгдөхгүй (нууц үгээ админы самбараас солино).
+      - key: DJANGO_SUPERUSER_PASSWORD
+        sync: false
+      # [Vercel-ээс авна] Vercel → төсөл → Domains хэсэг дэх хаяг, жишээ нь
+      #   https://pydocs-mn.vercel.app (төгсгөлд / тавихгүй).
+      #   Vercel-ийг хараахан deploy хийгээгүй бол хоосон үлдээгээд дараа нь нэмнэ.
+      - key: FRONTEND_URL
+        sync: false
+      # [Render өөрөө үүсгэнэ] Гараар оруулах шаардлагагүй.
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      # [Тогтсон] Үйлдвэрлэлд үргэлж false.
+      - key: DJANGO_DEBUG
+        value: "false"

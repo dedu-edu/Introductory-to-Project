@@ -1,0 +1,2144 @@
+[
+ {
+  "model": "content.section",
+  "pk": 1,
+  "fields": {
+   "slug": "getting-started",
+   "title": "Эхлэх",
+   "description_md": "Python-д шинээр орж буй бол дараах дарааллаар уншина уу.\n\n1. **[Python суулгах](/getting-started/install)** — компьютертаа Python 3.13 ба түүнээс дээш хувилбар суулгаж, шалгах.\n2. **[Анхны программ](/getting-started/first-program)** — файл үүсгэж, `print()`-ээр анхны программаа ажиллуулах.\n3. **[Built-in төрлүүд](/builtins)** — `str`, `list`, `dict` болон функцуудтай танилцах.\n4. **[Класс ба OOP](/oop/classes)** — өөрийн класс бичиж сурах.\n\n## Хуудас хэрхэн бичигдсэн бэ?\n\nMethod, функцийн хэсэг бүр ижил бүтэцтэй тул нэг удаа танилцахад хангалттай.\n\n| Хэсэг | Юу байдаг вэ |\n|---|---|\n| **Синтакс** | Хэрхэн бичих, параметр, буцаах утга |\n| **Тайлбар** | Юу хийдэг, хэзээ хэрэглэх — Монгол хэлээр |\n| **Жишээ** | Хуулж ажиллуулж болох код ба `# Гаралт:` мөр |\n| **Анхаарах** | Эхлэгчийн түгээмэл алдаа (байгаа үед) |\n\nХуудас бүрийн дээд хэсэгт байгаа **Python 3.13–3.15** тэмдэг нь жишээг аль хувилбар дээр шалгасныг заана.\n\n:::tip Жишээ кодыг ажиллуулах\nКодын баруун дээд буланд байгаа **Хуулах** товчийг дарж, VS Code эсвэл IDLE руу буулгаад `python файл.py` командаар ажиллуулна. Гарсан үр дүн жишээний `# Гаралт:` мөртэй ижил байх ёстой.\n:::",
+   "order": 1
+  }
+ },
+ {
+  "model": "content.section",
+  "pk": 2,
+  "fields": {
+   "slug": "builtins",
+   "title": "Built-in төрлүүд",
+   "description_md": "Python-д суурилагдсан төрөл, функцуудыг `import` хийлгүй шууд ашиглана. Энэ бүлэгт эхлэгчийн өдөр бүр хэрэглэдэг дөрвөн хэсгийг тайлбарлав.\n\n## Аль төрлийг хэзээ хэрэглэх вэ?\n\n| Төрөл | Жишээ | Өөрчлөгдөх эсэх | Хэзээ хэрэглэх |\n|---|---|---|---|\n| `str` | `\"Сайн уу\"` | Үгүй | Текст, нэр, мессеж |\n| `list` | `[3, 1, 2]` | Тийм | Дараалалтай, олон утга |\n| `dict` | `{\"нэр\": \"Бат\"}` | Тийм | Түлхүүрээр хайх өгөгдөл |\n| `tuple` | `(47.9, 106.9)` | Үгүй | Өөрчлөгдөхгүй бүлэг утга |\n\n:::tip Method ба функцийн ялгаа\n**Функц** (`len(x)`) нь бие даан дуудагдана. **Method** (`x.append(1)`) нь объектод цэгээр холбогдож, тухайн объект дээр ажиллана.\n:::",
+   "order": 2
+  }
+ },
+ {
+  "model": "content.section",
+  "pk": 3,
+  "fields": {
+   "slug": "oop",
+   "title": "Класс ба OOP",
+   "description_md": "Класс, объект, `__init__`, method, удамшил, нууцлал ба тусгай method-ийг алхам алхмаар, ажилладаг жишээтэй тайлбарлав. Эхний хуудаснаас дарааллаар нь уншихыг зөвлөнө.",
+   "order": 3
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 1,
+  "fields": {
+   "section": 1,
+   "slug": "install",
+   "title": "Python суулгах",
+   "summary": "Windows, macOS, Linux дээр Python 3.13 ба түүнээс дээш хувилбар суулгаж, шалгах заавар",
+   "body_md": "Энэ сайтын жишээнүүд **Python 3.13 ба түүнээс дээш** хувилбар дээр шалгагдсан. Python-ийг зөвхөн албан ёсны [python.org/downloads](https://www.python.org/downloads/) хаягаас татна.\n\n### Windows\n\n1. python.org-оос Windows-ийн суулгагчийг татна.\n2. Суулгагчийн эхний цонхонд **«Add python.exe to PATH»** нүдийг заавал чагтална.\n3. **Install Now** дарна.\n4. **Command Prompt** (эсвэл PowerShell) нээж хувилбараа шалгана:\n\n```text\npython --version\n```\n\n### macOS\n\n1. python.org-оос macOS-ийн суулгагчийг (`.pkg`) татаж суулгана.\n2. **Terminal** нээж шалгана:\n\n```text\npython3 --version\n```\n\n### Linux\n\nИхэнх дистрибуцид Python суусан байдаг. Хувилбараа шалгана:\n\n```text\npython3 --version\n```\n\n3.13-аас доош бол дистрибуцийнхаа багц удирдагчаар (жишээ нь `sudo apt install python3.13`) шинэчилнэ.\n\nХэрэв `Python 3.13.x` (эсвэл түүнээс дээш) гэж гарвал суулгалт амжилттай.\n\n## Код засварлагч\n\nКодыг ямар ч текст засварлагчаар бичиж болох ч эхлэгчид дараах хоёрыг зөвлөнө.\n\n| Засварлагч | Давуу тал |\n|---|---|\n| **IDLE** | Python-той хамт суудаг, нэмэлт тохиргоо шаардлагагүй |\n| **VS Code** | Үнэгүй; Python өргөтгөлөөр алдаа зааж, автоматаар гүйцээнэ |\n\n## Python ажиллаж байгааг шалгах\n\nТерминалд `python` (macOS, Linux-д `python3`) гэж бичиж Enter дарвал `>>>` гэсэн интерактив горим нээгдэнэ. Доорх кодыг бичиж үзээрэй.\n\n```python\nprint(2 + 3)\nprint(\"Сайн уу, Python!\")\n# Гаралт: 5\n# Гаралт: Сайн уу, Python!\n```\n\nИнтерактив горимоос гарахдаа `exit()` гэж бичнэ.\n\n:::warning Түгээмэл асуудал\n**`'python' is not recognized...`** гэж гарвал суулгахдаа «Add python.exe to PATH»-ийг чагтлаагүй байна. Суулгагчийг дахин ажиллуулж **Modify** → PATH-ийг нэмнэ, эсвэл `py --version` командыг оролдоно.\n:::",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 1,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 2,
+  "fields": {
+   "section": 1,
+   "slug": "first-program",
+   "title": "Анхны программ",
+   "summary": "Python-д анхны программаа бичиж ажиллуулах — хувьсагч, тайлбар, доголт, if, for",
+   "body_md": "## Файл үүсгэж ажиллуулах\n\n1. Шинэ хавтас үүсгэж, дотор нь `hello.py` нэртэй файл үүсгэнэ.\n2. Доорх кодыг хуулж буулгаад хадгална.\n3. Терминалаар тухайн хавтас руу орж ажиллуулна: `python hello.py`\n\n```python\nprint(\"Сайн уу, Монгол!\")\n# Гаралт: Сайн уу, Монгол!\n```\n\n## Хувьсагч\n\nХувьсагч бол утгыг нэрээр хадгалах хайрцаг. `=` тэмдэг нь «тэнцүү» биш, **«оноох»** гэсэн утгатай.\n\n```python\nname = \"Тэмүүлэн\"    # str — текст\nyear = 2026          # int — бүхэл тоо\ngpa = 3.6            # float — бутархай тоо\nis_student = True    # bool — үнэн / худал\nprint(name, year, gpa, is_student)\n# Гаралт: Тэмүүлэн 2026 3.6 True\n```\n\nХувьсагчийн нэрийг латин жижиг үсэг, доогуур зураасаар бичихийг зөвлөнө (`student_name`). Тоогоор эхэлж болохгүй.\n\n## Тайлбар (comment)\n\n`#` тэмдгээс хойших бүх зүйлийг Python уншихгүй. Кодоо өөртөө болон бусдад ойлгомжтой болгоход хэрэглэнэ.\n\n```python\n# Энэ мөр ажиллахгүй\nprice = 12000  # нэг ширхэгийн үнэ\nprint(price * 3)\n# Гаралт: 36000\n```\n\n## Доголт (indentation)\n\nPython-д кодын блокыг хаалтаар биш, **доголтоор** (4 зай) тодорхойлно. `if`, `for`, `def`, `class`-ын дараа `:` тавьж, дараагийн мөрүүдийг догол мөрөөр бичнэ.\n\n```python\ntemperature = -18\nif temperature < 0:\n    print(\"Хүйтэн байна\")\n    print(\"Дулаан хувцаслаарай\")\nelse:\n    print(\"Дулаахан\")\n\nfor city in [\"Улаанбаатар\", \"Эрдэнэт\", \"Дархан\"]:\n    print(city)\n# Гаралт: Хүйтэн байна\n# Гаралт: Дулаан хувцаслаарай\n# Гаралт: Улаанбаатар\n# Гаралт: Эрдэнэт\n# Гаралт: Дархан\n```\n\n:::warning Анхаарах\nДоголт буруу бол `IndentationError` гарна. Таб болон зайг холихгүй — VS Code нь Tab товчийг автоматаар 4 зай болгодог.\n:::\n\n## Дараагийн алхам\n\nОдоо [built-in функцууд](/builtins/functions)-тай танилцаж, [`str`](/builtins/str), [`list`](/builtins/list) төрлүүдийн method-уудыг туршаарай.",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 2,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 3,
+  "fields": {
+   "section": 2,
+   "slug": "functions",
+   "title": "Built-in функцууд",
+   "summary": "print, input, len, range, sorted зэрэг Python-ийн суурилагдсан функцуудын Монгол тайлбар, жишээ",
+   "body_md": "Built-in функц гэдэг нь Python-д анхнаасаа суурилагдсан, `import` хийлгүйгээр шууд дуудаж болдог функц юм. Энэ хуудсанд эхлэгчийн хамгийн их хэрэглэдэг 17 функцийг ангилж тайлбарлав.\n\n:::tip Унших заавар\nХэсэг бүр **Синтакс → Тайлбар → Жишээ** дарааллаар бичигдсэн. Жишээний `# Гаралт:` мөр нь кодыг ажиллуулахад дэлгэцэнд гарах үр дүн юм.\n:::",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 1,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 1,
+  "fields": {
+   "page": 3,
+   "order": 0,
+   "anchor": "print",
+   "name": "print()",
+   "summary": "Утгыг дэлгэцэнд хэвлэнэ.",
+   "signature": "print(*objects, sep=\" \", end=\"\\n\")",
+   "params_md": "`objects` — хэвлэх нэг ба түүнээс олон утга; `sep` — утгуудын хоорондох тэмдэгт; `end` — мөрийн төгсгөлд нэмэх тэмдэгт",
+   "returns": "`None`",
+   "description_md": "`print()` нь өгсөн утга бүрийг текст болгон хувиргаж, хооронд нь `sep`-ээр (анхдагчаар зай) холбож хэвлэнэ. Хэвлэсний дараа `end`-ийг (анхдагчаар шинэ мөр) нэмдэг тул дараагийн `print()` шинэ мөрөөс эхэлнэ.",
+   "note_md": "",
+   "group": "Оролт ба гаралт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 1,
+  "fields": {
+   "entry": 1,
+   "order": 0,
+   "code": "name = \"Болд\"\nage = 19\nprint(\"Нэр:\", name, \"Нас:\", age)\nprint(\"2026\", \"12\", \"16\", sep=\"-\")\nprint(\"Ачаалж байна\", end=\"...\")\nprint(\"бэлэн\")\n",
+   "expected_output": "Нэр: Болд Нас: 19\n2026-12-16\nАчаалж байна...бэлэн",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 2,
+  "fields": {
+   "page": 3,
+   "order": 1,
+   "anchor": "input",
+   "name": "input()",
+   "summary": "Хэрэглэгчээс гараар текст оруулж авна.",
+   "signature": "input(prompt=\"\")",
+   "params_md": "`prompt` — оруулахын өмнө харуулах текст",
+   "returns": "`str` — хэрэглэгчийн бичсэн текст",
+   "description_md": "`input()` нь программыг зогсоож, хэрэглэгч Enter дарах хүртэл хүлээнэ. Буцаах утга **үргэлж `str`** байдаг тул тоогоор тооцоо хийх бол `int()` эсвэл `float()`-оор хувиргана.",
+   "note_md": "Хэрэглэгч тоо биш текст оруулбал `int()` нь `ValueError` өгнө. Энэ жишээг терминал дээр өөрөө ажиллуулна уу.",
+   "group": "Оролт ба гаралт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 2,
+  "fields": {
+   "entry": 2,
+   "order": 0,
+   "code": "age = int(input(\"Насаа оруулна уу: \"))\nprint(\"Ирэх жил\", age + 1, \"настай болно.\")\n",
+   "expected_output": "Ирэх жил 19 настай болно.",
+   "skip_run": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 3,
+  "fields": {
+   "page": 3,
+   "order": 2,
+   "anchor": "len",
+   "name": "len()",
+   "summary": "Объектын урт буюу доторх элементийн тоог буцаана.",
+   "signature": "len(s)",
+   "params_md": "`s` — `str`, `list`, `tuple`, `dict`, `set` зэрэг дараалал эсвэл цуглуулга",
+   "returns": "`int`",
+   "description_md": "Тэмдэгт мөрийн хувьд тэмдэгтийн тоо, жагсаалтын хувьд элементийн тоо, толь бичгийн хувьд түлхүүрийн тоог буцаана. Монгол үсэг бүр нэг тэмдэгтэд тооцогдоно.",
+   "note_md": "",
+   "group": "Төрөл ба хувиргалт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 3,
+  "fields": {
+   "entry": 3,
+   "order": 0,
+   "code": "print(len(\"Сайн уу\"))\nprint(len([10, 20, 30]))\nprint(len({\"нэр\": \"Сараа\", \"нас\": 20}))\n",
+   "expected_output": "7\n3\n2",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 4,
+  "fields": {
+   "page": 3,
+   "order": 3,
+   "anchor": "type",
+   "name": "type()",
+   "summary": "Утгын төрлийг (класс) буцаана.",
+   "signature": "type(object)",
+   "params_md": "`object` — төрлийг нь мэдэх утга",
+   "returns": "тухайн утгын класс",
+   "description_md": "Хувьсагч ямар төрлийн утга агуулж байгааг шалгахад хэрэглэнэ. Алдаа засахдаа (debug) хамгийн их ашиглагддаг.",
+   "note_md": "",
+   "group": "Төрөл ба хувиргалт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 4,
+  "fields": {
+   "entry": 4,
+   "order": 0,
+   "code": "print(type(42))\nprint(type(3.14))\nprint(type(\"текст\"))\nprint(type([1, 2]).__name__)\n",
+   "expected_output": "<class 'int'>\n<class 'float'>\n<class 'str'>\nlist",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 5,
+  "fields": {
+   "page": 3,
+   "order": 4,
+   "anchor": "isinstance",
+   "name": "isinstance()",
+   "summary": "Утга тухайн төрөлд хамаарах эсэхийг шалгана.",
+   "signature": "isinstance(object, classinfo)",
+   "params_md": "`object` — шалгах утга; `classinfo` — класс эсвэл классуудын tuple",
+   "returns": "`bool`",
+   "description_md": "`type(x) == int` гэж харьцуулахын оронд `isinstance()` ашиглах нь зөв. Учир нь `isinstance()` удамшлыг тооцдог (дэлгэрэнгүйг [Удамшил](/oop/inheritance) хуудаснаас үзнэ үү).",
+   "note_md": "",
+   "group": "Төрөл ба хувиргалт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 5,
+  "fields": {
+   "entry": 5,
+   "order": 0,
+   "code": "print(isinstance(5, int))\nprint(isinstance(5.0, int))\nprint(isinstance(5.0, (int, float)))\n",
+   "expected_output": "True\nFalse\nTrue",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 6,
+  "fields": {
+   "page": 3,
+   "order": 5,
+   "anchor": "int",
+   "name": "int()",
+   "summary": "Утгыг бүхэл тоо болгон хувиргана.",
+   "signature": "int(x=0, base=10)",
+   "params_md": "`x` — тоо эсвэл тоон текст; `base` — текстийн тооллын систем (2, 8, 10, 16 гэх мэт)",
+   "returns": "`int`",
+   "description_md": "Бутархай тоог өгвөл таслалаас хойших хэсгийг **хаяна** (тоймлохгүй). Текст өгвөл зөвхөн бүхэл тоо илэрхийлсэн текст байх ёстой.",
+   "note_md": "`int(\"3.5\")` нь `ValueError` өгнө. Эхлээд `float(\"3.5\")`, дараа нь `int()` ашиглана.",
+   "group": "Төрөл ба хувиргалт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 6,
+  "fields": {
+   "entry": 6,
+   "order": 0,
+   "code": "print(int(\"25\") + 5)\nprint(int(9.99))\nprint(int(\"1010\", 2))\n",
+   "expected_output": "30\n9\n10",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 7,
+  "fields": {
+   "page": 3,
+   "order": 6,
+   "anchor": "float",
+   "name": "float()",
+   "summary": "Утгыг бутархай тоо болгон хувиргана.",
+   "signature": "float(x=0.0)",
+   "params_md": "`x` — тоо эсвэл тоон текст",
+   "returns": "`float`",
+   "description_md": "Бүхэл тоо болон `\"3.5\"` хэлбэрийн текстийг бутархай тоо болгоно. Бутархай тоо компьютерт ойролцоогоор хадгалагддаг тул маш нарийн тооцоонд жижиг зөрүү гарч болно.",
+   "note_md": "",
+   "group": "Төрөл ба хувиргалт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 7,
+  "fields": {
+   "entry": 7,
+   "order": 0,
+   "code": "print(float(\"3.5\") * 2)\nprint(float(7))\nprint(0.1 + 0.2)\n",
+   "expected_output": "7.0\n7.0\n0.30000000000000004",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 8,
+  "fields": {
+   "page": 3,
+   "order": 7,
+   "anchor": "str",
+   "name": "str()",
+   "summary": "Утгыг тэмдэгт мөр (текст) болгон хувиргана.",
+   "signature": "str(object=\"\")",
+   "params_md": "`object` — текст болгох утга",
+   "returns": "`str`",
+   "description_md": "Тоог текстэй `+`-ээр холбох боломжгүй тул эхлээд `str()`-ээр хувиргана. Ихэнх тохиолдолд f-string (`f\"{x}\"`) илүү тохиромжтой.",
+   "note_md": "",
+   "group": "Төрөл ба хувиргалт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 8,
+  "fields": {
+   "entry": 8,
+   "order": 0,
+   "code": "score = 95\nprint(\"Таны оноо: \" + str(score))\nprint(f\"Таны оноо: {score}\")\n",
+   "expected_output": "Таны оноо: 95\nТаны оноо: 95",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 9,
+  "fields": {
+   "page": 3,
+   "order": 8,
+   "anchor": "range",
+   "name": "range()",
+   "summary": "Тоон дараалал үүсгэнэ.",
+   "signature": "range(stop)\nrange(start, stop, step=1)",
+   "params_md": "`start` — эхлэх тоо (анхдагч 0); `stop` — **орохгүй** төгсгөлийн тоо; `step` — алхам",
+   "returns": "`range` объект",
+   "description_md": "`for` давталттай хамт хамгийн их хэрэглэгдэнэ. `range(5)` нь 0, 1, 2, 3, 4 гэсэн таван тоо өгнө — 5 өөрөө орохгүй.",
+   "note_md": "",
+   "group": "Давталт ба дараалал"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 9,
+  "fields": {
+   "entry": 9,
+   "order": 0,
+   "code": "print(list(range(5)))\nprint(list(range(2, 10, 3)))\nfor i in range(3, 0, -1):\n    print(i)\n",
+   "expected_output": "[0, 1, 2, 3, 4]\n[2, 5, 8]\n3\n2\n1",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 10,
+  "fields": {
+   "page": 3,
+   "order": 9,
+   "anchor": "enumerate",
+   "name": "enumerate()",
+   "summary": "Давталтад элемент бүрийн дугаарыг хамт өгнө.",
+   "signature": "enumerate(iterable, start=0)",
+   "params_md": "`iterable` — давтаж болох объект; `start` — эхний дугаар",
+   "returns": "`(дугаар, элемент)` хосуудын дараалал",
+   "description_md": "`for i in range(len(items))` гэж бичихийн оронд `enumerate()` ашиглавал код ойлгомжтой болно.",
+   "note_md": "",
+   "group": "Давталт ба дараалал"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 10,
+  "fields": {
+   "entry": 10,
+   "order": 0,
+   "code": "days = [\"Даваа\", \"Мягмар\", \"Лхагва\"]\nfor number, day in enumerate(days, start=1):\n    print(number, day)\n",
+   "expected_output": "1 Даваа\n2 Мягмар\n3 Лхагва",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 11,
+  "fields": {
+   "page": 3,
+   "order": 10,
+   "anchor": "zip",
+   "name": "zip()",
+   "summary": "Хэд хэдэн дарааллыг зэрэгцүүлж хослуулна.",
+   "signature": "zip(*iterables, strict=False)",
+   "params_md": "`iterables` — хослуулах дараалал; `strict` — `True` бол урт нь өөр байхад алдаа өгнө",
+   "returns": "tuple-уудын дараалал",
+   "description_md": "Хоёр жагсаалтын ижил байрлалтай элементийг хамт давтахад хэрэглэнэ. Урт нь өөр бол **богино** дараалал дуусахад зогсоно.",
+   "note_md": "",
+   "group": "Давталт ба дараалал"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 11,
+  "fields": {
+   "entry": 11,
+   "order": 0,
+   "code": "names = [\"Анар\", \"Төмөр\", \"Сувд\"]\nscores = [88, 92, 79]\nfor name, score in zip(names, scores):\n    print(f\"{name}: {score}\")\nprint(dict(zip(names, scores)))\n",
+   "expected_output": "Анар: 88\nТөмөр: 92\nСувд: 79\n{'Анар': 88, 'Төмөр': 92, 'Сувд': 79}",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 12,
+  "fields": {
+   "page": 3,
+   "order": 11,
+   "anchor": "sum",
+   "name": "sum()",
+   "summary": "Тоон дарааллын нийлбэрийг буцаана.",
+   "signature": "sum(iterable, /, start=0)",
+   "params_md": "`iterable` — тоонуудын дараалал; `start` — нийлбэрийн эхлэх утга",
+   "returns": "тоо",
+   "description_md": "Жагсаалтын бүх тоог давталтгүйгээр нэмнэ. Текстүүдийг нэгтгэхэд `sum()` биш [`str.join()`](/builtins/str#str-join) ашиглана.",
+   "note_md": "",
+   "group": "Тооцоо ба эрэмбэлэлт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 12,
+  "fields": {
+   "entry": 12,
+   "order": 0,
+   "code": "prices = [1500, 2300, 800]\nprint(sum(prices))\nprint(sum(prices, start=1000))\n",
+   "expected_output": "4600\n5600",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 13,
+  "fields": {
+   "page": 3,
+   "order": 12,
+   "anchor": "min-max",
+   "name": "min() ба max()",
+   "summary": "Хамгийн бага ба хамгийн их утгыг буцаана.",
+   "signature": "min(iterable, *, key=None, default=...)\nmax(iterable, *, key=None, default=...)\nmin(a, b, *args, key=None)",
+   "params_md": "`iterable` — харьцуулах утгууд; `key` — харьцуулах шалгуур болох функц; `default` — дараалал хоосон үед буцаах утга",
+   "returns": "хамгийн бага / их элемент",
+   "description_md": "Нэг дараалал эсвэл хэд хэдэн утгыг шууд өгч болно. `key=len` гэвэл урт нь хамгийн их/бага текстийг олно.",
+   "note_md": "Хоосон жагсаалтад `default`-гүйгээр `min()`, `max()` дуудвал `ValueError` гарна.",
+   "group": "Тооцоо ба эрэмбэлэлт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 13,
+  "fields": {
+   "entry": 13,
+   "order": 0,
+   "code": "temps = [-12, -25, -8, -30]\nprint(min(temps), max(temps))\nwords = [\"нар\", \"сар\", \"одод\"]\nprint(max(words, key=len))\nprint(max([], default=0))\n",
+   "expected_output": "-30 -8\nодод\n0",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 14,
+  "fields": {
+   "page": 3,
+   "order": 13,
+   "anchor": "sorted",
+   "name": "sorted()",
+   "summary": "Эрэмбэлсэн **шинэ** жагсаалт буцаана.",
+   "signature": "sorted(iterable, /, *, key=None, reverse=False)",
+   "params_md": "`iterable` — эрэмбэлэх дараалал; `key` — эрэмбэлэх шалгуур функц; `reverse` — `True` бол буурахаар",
+   "returns": "шинэ `list`",
+   "description_md": "Анхны дараалал өөрчлөгдөхгүй. Жагсаалтыг өөрийг нь эрэмбэлэх бол [`list.sort()`](/builtins/list#list-sort) ашиглана.",
+   "note_md": "",
+   "group": "Тооцоо ба эрэмбэлэлт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 14,
+  "fields": {
+   "entry": 14,
+   "order": 0,
+   "code": "nums = [5, 2, 9, 1]\nprint(sorted(nums))\nprint(sorted(nums, reverse=True))\nprint(nums)\nprint(sorted([\"Орхон\", \"Туул\", \"Сэлэнгэ\"], key=len))\n",
+   "expected_output": "[1, 2, 5, 9]\n[9, 5, 2, 1]\n[5, 2, 9, 1]\n['Туул', 'Орхон', 'Сэлэнгэ']",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 15,
+  "fields": {
+   "page": 3,
+   "order": 14,
+   "anchor": "abs",
+   "name": "abs()",
+   "summary": "Тооны абсолют утгыг буцаана.",
+   "signature": "abs(x)",
+   "params_md": "`x` — тоо",
+   "returns": "сөрөг биш тоо",
+   "description_md": "Хоёр тооны зөрүүг тэмдэггүйгээр олоход тохиромжтой.",
+   "note_md": "",
+   "group": "Тооцоо ба эрэмбэлэлт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 15,
+  "fields": {
+   "entry": 15,
+   "order": 0,
+   "code": "print(abs(-7))\nprint(abs(3 - 10))\n",
+   "expected_output": "7\n7",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 16,
+  "fields": {
+   "page": 3,
+   "order": 15,
+   "anchor": "round",
+   "name": "round()",
+   "summary": "Тоог тоймлоно.",
+   "signature": "round(number, ndigits=None)",
+   "params_md": "`number` — тоймлох тоо; `ndigits` — таслалаас хойш үлдээх оронгийн тоо",
+   "returns": "`ndigits` өгөөгүй бол `int`, өгсөн бол `float`",
+   "description_md": "Python нь яг дундах утгыг (.5) **хамгийн ойрын тэгш** тоо руу тоймлодог («банкны тоймлол»). Тиймээс `round(2.5)` нь 2 болно.",
+   "note_md": "",
+   "group": "Тооцоо ба эрэмбэлэлт"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 16,
+  "fields": {
+   "entry": 16,
+   "order": 0,
+   "code": "print(round(3.14159, 2))\nprint(round(2.5))\nprint(round(3.5))\n",
+   "expected_output": "3.14\n2\n4",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 4,
+  "fields": {
+   "section": 2,
+   "slug": "str",
+   "title": "str — тэмдэгт мөр",
+   "summary": "Python-ийн str (тэмдэгт мөр) төрлийн split, join, replace, strip зэрэг method-уудын Монгол тайлбар",
+   "body_md": "`str` нь текстийг хадгалах төрөл. Тэмдэгт мөрийг хашилтад (`\"...\"` эсвэл `'...'`) бичнэ. Python-ий `str` нь Юникод тул Монгол кирилл үсгийг асуудалгүй хадгална.\n\n:::info Чухал: str өөрчлөгддөггүй (immutable)\n`str`-ийн method-ууд анхны текстийг **өөрчилдөггүй** — үргэлж **шинэ** текст буцаана. Тиймээс үр дүнг хувьсагчид хадгалах хэрэгтэй: `text = text.upper()`.\n:::",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 2,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 17,
+  "fields": {
+   "page": 4,
+   "order": 0,
+   "anchor": "str-upper",
+   "name": "upper()",
+   "summary": "Бүх үсгийг том болгоно.",
+   "signature": "str.upper()",
+   "params_md": "байхгүй",
+   "returns": "шинэ `str`",
+   "description_md": "Латин болон кирилл үсгийг хоёуланг нь том болгоно. Тоо, тэмдэгт өөрчлөгдөхгүй.",
+   "note_md": "",
+   "group": "Том, жижиг үсэг"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 17,
+  "fields": {
+   "entry": 17,
+   "order": 0,
+   "code": "city = \"Улаанбаатар 2026\"\nprint(city.upper())\n",
+   "expected_output": "УЛААНБААТАР 2026",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 18,
+  "fields": {
+   "page": 4,
+   "order": 1,
+   "anchor": "str-lower",
+   "name": "lower()",
+   "summary": "Бүх үсгийг жижиг болгоно.",
+   "signature": "str.lower()",
+   "params_md": "байхгүй",
+   "returns": "шинэ `str`",
+   "description_md": "Хэрэглэгчийн оруулсан текстийг том, жижиг үсгээс үл хамааран харьцуулахад хэрэглэнэ.",
+   "note_md": "",
+   "group": "Том, жижиг үсэг"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 18,
+  "fields": {
+   "entry": 18,
+   "order": 0,
+   "code": "answer = \"ТИЙМ\"\nprint(answer.lower() == \"тийм\")\n",
+   "expected_output": "True",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 19,
+  "fields": {
+   "page": 4,
+   "order": 2,
+   "anchor": "str-title",
+   "name": "title()",
+   "summary": "Үг бүрийн эхний үсгийг том болгоно.",
+   "signature": "str.title()",
+   "params_md": "байхгүй",
+   "returns": "шинэ `str`",
+   "description_md": "Нэр, гарчгийг жигд хэлбэрт оруулахад тохиромжтой.",
+   "note_md": "",
+   "group": "Том, жижиг үсэг"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 19,
+  "fields": {
+   "entry": 19,
+   "order": 0,
+   "code": "print(\"бат-эрдэнэ болд\".title())\n",
+   "expected_output": "Бат-Эрдэнэ Болд",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 20,
+  "fields": {
+   "page": 4,
+   "order": 3,
+   "anchor": "str-strip",
+   "name": "strip()",
+   "summary": "Текстийн эхэн ба төгсгөлийн зай, тэмдэгтийг арилгана.",
+   "signature": "str.strip(chars=None)",
+   "params_md": "`chars` — арилгах тэмдэгтүүд; өгөөгүй бол зай, таб, шинэ мөр",
+   "returns": "шинэ `str`",
+   "description_md": "Зөвхөн **хоёр захаас** арилгана, дундах зайд хүрэхгүй. Зөвхөн зүүнээс арилгах бол `lstrip()`, баруунаас бол `rstrip()`.",
+   "note_md": "",
+   "group": "Цэвэрлэх ба задлах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 20,
+  "fields": {
+   "entry": 20,
+   "order": 0,
+   "code": "raw = \"   сайн уу   \\n\"\nprint(repr(raw.strip()))\nprint(\"--Python--\".strip(\"-\"))\n",
+   "expected_output": "'сайн уу'\nPython",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 21,
+  "fields": {
+   "page": 4,
+   "order": 4,
+   "anchor": "str-split",
+   "name": "split()",
+   "summary": "Текстийг хуваагчаар тасалж, жагсаалт болгоно.",
+   "signature": "str.split(sep=None, maxsplit=-1)",
+   "params_md": "`sep` — хуваагч тэмдэгт; өгөөгүй бол аливаа зайгаар хуваана; `maxsplit` — хамгийн ихдээ хэдэн удаа хуваах",
+   "returns": "`list[str]`",
+   "description_md": "Өгүүлбэрийг үг болгох, CSV мөрийг талбар болгон задлахад хэрэглэнэ. `sep` өгөөгүй үед олон зайг нэг гэж үзэж, хоосон элемент үүсгэхгүй.",
+   "note_md": "",
+   "group": "Цэвэрлэх ба задлах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 21,
+  "fields": {
+   "entry": 21,
+   "order": 0,
+   "code": "sentence = \"Би   Python  сурч байна\"\nprint(sentence.split())\nrow = \"Сараа,20,Дархан\"\nprint(row.split(\",\"))\nprint(\"a-b-c-d\".split(\"-\", maxsplit=1))\n",
+   "expected_output": "['Би', 'Python', 'сурч', 'байна']\n['Сараа', '20', 'Дархан']\n['a', 'b-c-d']",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 22,
+  "fields": {
+   "page": 4,
+   "order": 5,
+   "anchor": "str-join",
+   "name": "join()",
+   "summary": "Жагсаалтын текстүүдийг нэг текст болгон холбоно.",
+   "signature": "separator.join(iterable)",
+   "params_md": "`iterable` — зөвхөн `str` элементтэй дараалал",
+   "returns": "шинэ `str`",
+   "description_md": "`split()`-ийн эсрэг үйлдэл. Холбох тэмдэгтийг **урд нь** бичдэгийг анхаар: `\", \".join(...)`.",
+   "note_md": "Жагсаалтад тоо байвал `TypeError` гарна. Эхлээд хувиргана: `\", \".join(str(n) for n in nums)`.",
+   "group": "Цэвэрлэх ба задлах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 22,
+  "fields": {
+   "entry": 22,
+   "order": 0,
+   "code": "words = [\"Хангай\", \"Говь\", \"Тал\"]\nprint(\", \".join(words))\nprint(\"-\".join(\"2026\"))\n",
+   "expected_output": "Хангай, Говь, Тал\n2-0-2-6",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 23,
+  "fields": {
+   "page": 4,
+   "order": 6,
+   "anchor": "str-replace",
+   "name": "replace()",
+   "summary": "Текст доторх хэсгийг өөр текстээр солино.",
+   "signature": "str.replace(old, new, count=-1)",
+   "params_md": "`old` — солих хэсэг; `new` — шинэ хэсэг; `count` — хамгийн ихдээ хэдэн удаа солих",
+   "returns": "шинэ `str`",
+   "description_md": "`old` олдохгүй бол анхны текстийг хэвээр нь буцаана, алдаа өгөхгүй.",
+   "note_md": "",
+   "group": "Хайх ба солих"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 23,
+  "fields": {
+   "entry": 23,
+   "order": 0,
+   "code": "msg = \"муур муур нохой\"\nprint(msg.replace(\"муур\", \"морь\"))\nprint(msg.replace(\"муур\", \"морь\", 1))\n",
+   "expected_output": "морь морь нохой\nморь муур нохой",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 24,
+  "fields": {
+   "page": 4,
+   "order": 7,
+   "anchor": "str-find",
+   "name": "find()",
+   "summary": "Хэсэг текстийн анхны байрлалыг (индекс) олно.",
+   "signature": "str.find(sub, start=0, end=len(str))",
+   "params_md": "`sub` — хайх текст; `start`, `end` — хайх муж",
+   "returns": "`int` — олдвол индекс, олдохгүй бол `-1`",
+   "description_md": "Индекс 0-ээс эхэлж тоологдоно. Зөвхөн байгаа эсэхийг шалгах бол `in` оператор илүү ойлгомжтой: `\"py\" in text`.",
+   "note_md": "",
+   "group": "Хайх ба солих"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 24,
+  "fields": {
+   "entry": 24,
+   "order": 0,
+   "code": "text = \"python сурах\"\nprint(text.find(\"сурах\"))\nprint(text.find(\"java\"))\nprint(\"сурах\" in text)\n",
+   "expected_output": "7\n-1\nTrue",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 25,
+  "fields": {
+   "page": 4,
+   "order": 8,
+   "anchor": "str-count",
+   "name": "count()",
+   "summary": "Хэсэг текст хэдэн удаа орсныг тоолно.",
+   "signature": "str.count(sub, start=0, end=len(str))",
+   "params_md": "`sub` — тоолох текст",
+   "returns": "`int`",
+   "description_md": "Давхцахгүй давталтыг тоолно: `\"аааа\".count(\"аа\")` нь 2.",
+   "note_md": "",
+   "group": "Хайх ба солих"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 25,
+  "fields": {
+   "entry": 25,
+   "order": 0,
+   "code": "print(\"банана\".count(\"а\"))\nprint(\"аааа\".count(\"аа\"))\n",
+   "expected_output": "3\n2",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 26,
+  "fields": {
+   "page": 4,
+   "order": 9,
+   "anchor": "str-startswith",
+   "name": "startswith() ба endswith()",
+   "summary": "Текст тухайн хэсгээр эхэлж / төгсөж байгааг шалгана.",
+   "signature": "str.startswith(prefix, start=0, end=len(str))\nstr.endswith(suffix, start=0, end=len(str))",
+   "params_md": "`prefix` / `suffix` — текст эсвэл текстүүдийн tuple",
+   "returns": "`bool`",
+   "description_md": "Файлын өргөтгөл, утасны дугаарын эхлэл зэргийг шалгахад тохиромжтой. Tuple өгвөл аль нэгээр нь эхэлсэн бол `True`.",
+   "note_md": "",
+   "group": "Хайх ба солих"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 26,
+  "fields": {
+   "entry": 26,
+   "order": 0,
+   "code": "file = \"report.pdf\"\nprint(file.endswith(\".pdf\"))\nprint(file.endswith((\".jpg\", \".png\")))\nprint(\"99112233\".startswith((\"99\", \"88\")))\n",
+   "expected_output": "True\nFalse\nTrue",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 27,
+  "fields": {
+   "page": 4,
+   "order": 10,
+   "anchor": "str-isdigit",
+   "name": "isdigit()",
+   "summary": "Текст зөвхөн цифрээс бүрдэх эсэхийг шалгана.",
+   "signature": "str.isdigit()",
+   "params_md": "байхгүй",
+   "returns": "`bool`",
+   "description_md": "`int()`-ээр хувиргахын өмнө шалгахад хэрэглэнэ. Хасах тэмдэг, цэгтэй текст (`\"-5\"`, `\"3.5\"`) нь `False` өгнө.",
+   "note_md": "",
+   "group": "Шалгах ба форматлах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 27,
+  "fields": {
+   "entry": 27,
+   "order": 0,
+   "code": "print(\"2026\".isdigit())\nprint(\"20 26\".isdigit())\nprint(\"-5\".isdigit())\n",
+   "expected_output": "True\nFalse\nFalse",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 28,
+  "fields": {
+   "page": 4,
+   "order": 11,
+   "anchor": "str-format",
+   "name": "format() ба f-string",
+   "summary": "Текст дотор утга оруулж форматлана.",
+   "signature": "\"... {} ...\".format(value)\nf\"... {expression:format_spec} ...\"",
+   "params_md": "`value` — оруулах утга; `format_spec` — оронгийн тоо, өргөн зэрэг формат",
+   "returns": "шинэ `str`",
+   "description_md": "f-string (Python 3.6-аас хойш) нь хамгийн товч, түгээмэл арга. `:.2f` нь таслалаас хойш 2 орон, `:,` нь мянгатын таслал үүсгэнэ.",
+   "note_md": "",
+   "group": "Шалгах ба форматлах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 28,
+  "fields": {
+   "entry": 28,
+   "order": 0,
+   "code": "name, price = \"Ном\", 12500.5\nprint(\"{} — {}₮\".format(name, price))\nprint(f\"{name} — {price:,.2f}₮\")\nprint(f\"{'id':>5}|\")\n",
+   "expected_output": "Ном — 12500.5₮\nНом — 12,500.50₮\n   id|",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 5,
+  "fields": {
+   "section": 2,
+   "slug": "list",
+   "title": "list — жагсаалт",
+   "summary": "Python-ийн list (жагсаалт) төрлийн append, extend, insert, pop, sort зэрэг method-уудын Монгол тайлбар",
+   "body_md": "`list` нь олон утгыг дараалалтайгаар хадгалах төрөл. Дөрвөлжин хаалтад, таслалаар тусгаарлан бичнэ: `[1, 2, 3]`. Нэг жагсаалтад өөр өөр төрлийн утга хадгалж болно.\n\n:::info Чухал: list өөрчлөгддөг (mutable)\n`str`-ээс ялгаатай нь ихэнх `list` method жагсаалтыг **өөрийг нь өөрчилж**, `None` буцаана. Тиймээс `nums = nums.append(4)` гэж **бичихгүй** — `nums` нь `None` болчихно.\n:::",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 3,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 29,
+  "fields": {
+   "page": 5,
+   "order": 0,
+   "anchor": "list-append",
+   "name": "append()",
+   "summary": "Жагсаалтын төгсгөлд нэг элемент нэмнэ.",
+   "signature": "list.append(x)",
+   "params_md": "`x` — нэмэх элемент",
+   "returns": "`None`",
+   "description_md": "Жагсаалтад элемент нэмэх хамгийн түгээмэл арга. Элементийг үргэлж **хамгийн сүүлд** нэмнэ. Жагсаалт өгвөл нэг элемент (дотоод жагсаалт) болж нэмэгдэнэ — олон элемент нэмэх бол [`extend()`](#list-extend).",
+   "note_md": "",
+   "group": "Элемент нэмэх"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 29,
+  "fields": {
+   "entry": 29,
+   "order": 0,
+   "code": "fruits = [\"алим\", \"банана\"]\nfruits.append(\"жүрж\")\nprint(fruits)\nfruits.append([\"усан үзэм\", \"интоор\"])\nprint(fruits)\n",
+   "expected_output": "['алим', 'банана', 'жүрж']\n['алим', 'банана', 'жүрж', ['усан үзэм', 'интоор']]",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 30,
+  "fields": {
+   "page": 5,
+   "order": 1,
+   "anchor": "list-extend",
+   "name": "extend()",
+   "summary": "Өөр дарааллын бүх элементийг төгсгөлд нэмнэ.",
+   "signature": "list.extend(iterable)",
+   "params_md": "`iterable` — элементүүдийг нь нэмэх дараалал",
+   "returns": "`None`",
+   "description_md": "`a.extend(b)` нь `a += b`-тэй ижил. `append()`-ээс ялгаатай нь элемент бүрийг тус тусад нь нэмнэ.",
+   "note_md": "",
+   "group": "Элемент нэмэх"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 30,
+  "fields": {
+   "entry": 30,
+   "order": 0,
+   "code": "a = [1, 2]\na.extend([3, 4])\nprint(a)\na.extend(\"ab\")\nprint(a)\n",
+   "expected_output": "[1, 2, 3, 4]\n[1, 2, 3, 4, 'a', 'b']",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 31,
+  "fields": {
+   "page": 5,
+   "order": 2,
+   "anchor": "list-insert",
+   "name": "insert()",
+   "summary": "Заасан байрлалд элемент оруулна.",
+   "signature": "list.insert(i, x)",
+   "params_md": "`i` — оруулах индекс; `x` — оруулах элемент",
+   "returns": "`None`",
+   "description_md": "`i` байрлал дахь болон түүнээс хойших элементүүд нэг байр баруун тийш шилжинэ. `insert(0, x)` нь эхэнд нэмнэ.",
+   "note_md": "",
+   "group": "Элемент нэмэх"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 31,
+  "fields": {
+   "entry": 31,
+   "order": 0,
+   "code": "queue = [\"Бат\", \"Дорж\"]\nqueue.insert(0, \"Ану\")\nqueue.insert(2, \"Цэцэг\")\nprint(queue)\n",
+   "expected_output": "['Ану', 'Бат', 'Цэцэг', 'Дорж']",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 32,
+  "fields": {
+   "page": 5,
+   "order": 3,
+   "anchor": "list-remove",
+   "name": "remove()",
+   "summary": "Тухайн утгатай **анхны** элементийг устгана.",
+   "signature": "list.remove(x)",
+   "params_md": "`x` — устгах утга",
+   "returns": "`None`",
+   "description_md": "Утгаар нь хайж устгана (индексээр биш). Ижил утга олон байвал зөвхөн эхнийхийг устгана.",
+   "note_md": "Утга жагсаалтад байхгүй бол `ValueError` гарна. Шаардлагатай бол эхлээд `if x in colors:` гэж шалгана.",
+   "group": "Элемент устгах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 32,
+  "fields": {
+   "entry": 32,
+   "order": 0,
+   "code": "colors = [\"улаан\", \"цэнхэр\", \"улаан\"]\ncolors.remove(\"улаан\")\nprint(colors)\n",
+   "expected_output": "['цэнхэр', 'улаан']",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 33,
+  "fields": {
+   "page": 5,
+   "order": 4,
+   "anchor": "list-pop",
+   "name": "pop()",
+   "summary": "Заасан байрлалын элементийг устгаж, буцаана.",
+   "signature": "list.pop(i=-1)",
+   "params_md": "`i` — устгах индекс; өгөөгүй бол сүүлийн элемент",
+   "returns": "устгасан элемент",
+   "description_md": "`remove()`-оос ялгаатай нь **индексээр** устгаж, устгасан утгыг буцаадаг тул дараа нь ашиглаж болно. Стек (сүүлд орсон нь эхэлж гарах) хэрэгжүүлэхэд тохиромжтой.",
+   "note_md": "Хоосон жагсаалтаас `pop()` хийвэл `IndexError` гарна.",
+   "group": "Элемент устгах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 33,
+  "fields": {
+   "entry": 33,
+   "order": 0,
+   "code": "stack = [10, 20, 30]\nlast = stack.pop()\nfirst = stack.pop(0)\nprint(last, first, stack)\n",
+   "expected_output": "30 10 [20]",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 34,
+  "fields": {
+   "page": 5,
+   "order": 5,
+   "anchor": "list-clear",
+   "name": "clear()",
+   "summary": "Жагсаалтын бүх элементийг устгана.",
+   "signature": "list.clear()",
+   "params_md": "байхгүй",
+   "returns": "`None`",
+   "description_md": "Жагсаалт хоосон (`[]`) болно, гэхдээ объект хэвээр үлдэнэ. `del a[:]`-тэй ижил.",
+   "note_md": "",
+   "group": "Элемент устгах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 34,
+  "fields": {
+   "entry": 34,
+   "order": 0,
+   "code": "cart = [\"сүү\", \"талх\"]\ncart.clear()\nprint(cart, len(cart))\n",
+   "expected_output": "[] 0",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 35,
+  "fields": {
+   "page": 5,
+   "order": 6,
+   "anchor": "list-index",
+   "name": "index()",
+   "summary": "Тухайн утгын анхны индексийг буцаана.",
+   "signature": "list.index(x, start=0, end=len(list))",
+   "params_md": "`x` — хайх утга; `start`, `end` — хайх муж",
+   "returns": "`int`",
+   "description_md": "Индекс 0-ээс эхэлнэ. `str.find()`-ээс ялгаатай нь олдохгүй үед `-1` биш, **алдаа** өгнө.",
+   "note_md": "Утга байхгүй бол `ValueError` гарна.",
+   "group": "Хайх ба тоолох"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 35,
+  "fields": {
+   "entry": 35,
+   "order": 0,
+   "code": "planets = [\"Буд\", \"Сугар\", \"Дэлхий\", \"Ангараг\"]\nprint(planets.index(\"Дэлхий\"))\n",
+   "expected_output": "2",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 36,
+  "fields": {
+   "page": 5,
+   "order": 7,
+   "anchor": "list-count",
+   "name": "count()",
+   "summary": "Тухайн утга хэдэн удаа орсныг тоолно.",
+   "signature": "list.count(x)",
+   "params_md": "`x` — тоолох утга",
+   "returns": "`int`",
+   "description_md": "Утга байхгүй бол алдаа өгөхгүй, `0` буцаана.",
+   "note_md": "",
+   "group": "Хайх ба тоолох"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 36,
+  "fields": {
+   "entry": 36,
+   "order": 0,
+   "code": "votes = [\"тийм\", \"үгүй\", \"тийм\", \"тийм\"]\nprint(votes.count(\"тийм\"))\nprint(votes.count(\"магадгүй\"))\n",
+   "expected_output": "3\n0",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 37,
+  "fields": {
+   "page": 5,
+   "order": 8,
+   "anchor": "list-sort",
+   "name": "sort()",
+   "summary": "Жагсаалтыг өөрийг нь эрэмбэлнэ.",
+   "signature": "list.sort(*, key=None, reverse=False)",
+   "params_md": "`key` — эрэмбэлэх шалгуур функц; `reverse` — `True` бол буурахаар",
+   "returns": "`None`",
+   "description_md": "Анхны жагсаалт өөрчлөгдөнө. Анхных нь хэрэгтэй бол [`sorted()`](/builtins/functions#sorted) ашиглаж шинэ жагсаалт авна.",
+   "note_md": "",
+   "group": "Эрэмбэлэх ба хуулах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 37,
+  "fields": {
+   "entry": 37,
+   "order": 0,
+   "code": "scores = [72, 95, 88]\nscores.sort()\nprint(scores)\nscores.sort(reverse=True)\nprint(scores)\nnames = [\"Оюун\", \"Ган\", \"Мөнхбат\"]\nnames.sort(key=len)\nprint(names)\n",
+   "expected_output": "[72, 88, 95]\n[95, 88, 72]\n['Ган', 'Оюун', 'Мөнхбат']",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 38,
+  "fields": {
+   "page": 5,
+   "order": 9,
+   "anchor": "list-reverse",
+   "name": "reverse()",
+   "summary": "Жагсаалтын дарааллыг урвуулна.",
+   "signature": "list.reverse()",
+   "params_md": "байхгүй",
+   "returns": "`None`",
+   "description_md": "Эрэмбэлэхгүй, зөвхөн одоогийн дарааллыг эсрэгээр нь болгоно. Шинэ жагсаалт авах бол `a[::-1]`.",
+   "note_md": "",
+   "group": "Эрэмбэлэх ба хуулах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 38,
+  "fields": {
+   "entry": 38,
+   "order": 0,
+   "code": "steps = [1, 2, 3]\nsteps.reverse()\nprint(steps)\nprint([1, 2, 3][::-1])\n",
+   "expected_output": "[3, 2, 1]\n[3, 2, 1]",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 39,
+  "fields": {
+   "page": 5,
+   "order": 10,
+   "anchor": "list-copy",
+   "name": "copy()",
+   "summary": "Жагсаалтын хуулбарыг буцаана.",
+   "signature": "list.copy()",
+   "params_md": "байхгүй",
+   "returns": "шинэ `list` (өнгөц хуулбар)",
+   "description_md": "`b = a` гэж бичвэл хуулбар **үүсэхгүй** — хоёр нэр нэг жагсаалтыг заана. Тусдаа жагсаалт хэрэгтэй бол `copy()` ашиглана.",
+   "note_md": "`copy()` нь **өнгөц** хуулбар: дотоод жагсаалтууд хуваалцагдсан хэвээр үлдэнэ. Бүрэн хуулбар хэрэгтэй бол `import copy; copy.deepcopy(a)`.",
+   "group": "Эрэмбэлэх ба хуулах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 39,
+  "fields": {
+   "entry": 39,
+   "order": 0,
+   "code": "a = [1, 2, 3]\nsame = a\nclone = a.copy()\na.append(4)\nprint(same)\nprint(clone)\n",
+   "expected_output": "[1, 2, 3, 4]\n[1, 2, 3]",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 6,
+  "fields": {
+   "section": 2,
+   "slug": "dict",
+   "title": "dict — толь бичиг",
+   "summary": "Python-ийн dict (толь бичиг) төрлийн get, items, update, setdefault зэрэг method-уудын Монгол тайлбар",
+   "body_md": "`dict` нь **түлхүүр → утга** хосыг хадгалах төрөл. Утгыг индексээр биш, түлхүүрээр нь хурдан олно. Угалзан хаалтад бичнэ: `{\"нэр\": \"Сараа\", \"нас\": 20}`.\n\n:::info Мэдэх зүйл\n- Түлхүүр давтагдахгүй; ижил түлхүүрт дахин утга оноовол хуучныг нь дарна.\n- Түлхүүр нь өөрчлөгддөггүй төрөл байх ёстой (`str`, `int`, `tuple`). Жагсаалт түлхүүр болохгүй.\n- Python 3.7-оос хойш `dict` нь элемент нэмсэн дарааллаа хадгална.\n:::",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 4,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 40,
+  "fields": {
+   "page": 6,
+   "order": 0,
+   "anchor": "dict-get",
+   "name": "get()",
+   "summary": "Түлхүүрийн утгыг алдаагүйгээр авна.",
+   "signature": "dict.get(key, default=None)",
+   "params_md": "`key` — хайх түлхүүр; `default` — түлхүүр байхгүй үед буцаах утга",
+   "returns": "утга эсвэл `default`",
+   "description_md": "`d[key]` нь түлхүүр байхгүй үед `KeyError` өгдөг бол `get()` нь `None` (эсвэл `default`) буцаана.",
+   "note_md": "",
+   "group": "Утга авах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 40,
+  "fields": {
+   "entry": 40,
+   "order": 0,
+   "code": "student = {\"нэр\": \"Тэмүүлэн\", \"анги\": \"4-4\"}\nprint(student.get(\"нэр\"))\nprint(student.get(\"утас\"))\nprint(student.get(\"утас\", \"бүртгэлгүй\"))\n",
+   "expected_output": "Тэмүүлэн\nNone\nбүртгэлгүй",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 41,
+  "fields": {
+   "page": 6,
+   "order": 1,
+   "anchor": "dict-keys",
+   "name": "keys()",
+   "summary": "Бүх түлхүүрийг буцаана.",
+   "signature": "dict.keys()",
+   "params_md": "байхгүй",
+   "returns": "`dict_keys` харагдац (view)",
+   "description_md": "Харагдац нь толь бичиг өөрчлөгдөхөд дагаж өөрчлөгдөнө. Жагсаалт хэрэгтэй бол `list(d.keys())`. `for k in d:` гэж бичихэд түлхүүрээр шууд давтана.",
+   "note_md": "",
+   "group": "Утга авах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 41,
+  "fields": {
+   "entry": 41,
+   "order": 0,
+   "code": "prices = {\"сүү\": 3200, \"талх\": 2500}\nprint(list(prices.keys()))\nfor name in prices:\n    print(name)\n",
+   "expected_output": "['сүү', 'талх']\nсүү\nталх",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 42,
+  "fields": {
+   "page": 6,
+   "order": 2,
+   "anchor": "dict-values",
+   "name": "values()",
+   "summary": "Бүх утгыг буцаана.",
+   "signature": "dict.values()",
+   "params_md": "байхгүй",
+   "returns": "`dict_values` харагдац",
+   "description_md": "Утгуудын нийлбэр, дээд утга зэргийг олоход хэрэглэнэ.",
+   "note_md": "",
+   "group": "Утга авах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 42,
+  "fields": {
+   "entry": 42,
+   "order": 0,
+   "code": "prices = {\"сүү\": 3200, \"талх\": 2500, \"өндөг\": 6000}\nprint(sum(prices.values()))\nprint(max(prices.values()))\n",
+   "expected_output": "11700\n6000",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 43,
+  "fields": {
+   "page": 6,
+   "order": 3,
+   "anchor": "dict-items",
+   "name": "items()",
+   "summary": "Бүх `(түлхүүр, утга)` хосыг буцаана.",
+   "signature": "dict.items()",
+   "params_md": "байхгүй",
+   "returns": "`dict_items` харагдац",
+   "description_md": "Түлхүүр ба утгыг хамт давтах хамгийн зөв арга.",
+   "note_md": "",
+   "group": "Утга авах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 43,
+  "fields": {
+   "entry": 43,
+   "order": 0,
+   "code": "capital = {\"Монгол\": \"Улаанбаатар\", \"Япон\": \"Токио\"}\nfor country, city in capital.items():\n    print(f\"{country} → {city}\")\n",
+   "expected_output": "Монгол → Улаанбаатар\nЯпон → Токио",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 44,
+  "fields": {
+   "page": 6,
+   "order": 4,
+   "anchor": "dict-update",
+   "name": "update()",
+   "summary": "Өөр толь бичгийн хосуудыг нэмж, давхцсан түлхүүрийн утгыг шинэчилнэ.",
+   "signature": "dict.update(other=(), /, **kwargs)",
+   "params_md": "`other` — толь бичиг эсвэл хосуудын дараалал; `kwargs` — `нэр=утга` хэлбэрийн хосууд",
+   "returns": "`None`",
+   "description_md": "Олон утгыг нэг дор нэмэх, шинэчлэхэд хэрэглэнэ. Python 3.9-өөс хойш `a | b` оператороор шинэ толь бичиг авч болно.",
+   "note_md": "",
+   "group": "Өөрчлөх"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 44,
+  "fields": {
+   "entry": 44,
+   "order": 0,
+   "code": "config = {\"theme\": \"light\", \"lang\": \"mn\"}\nconfig.update({\"theme\": \"dark\", \"size\": 14})\nprint(config)\n",
+   "expected_output": "{'theme': 'dark', 'lang': 'mn', 'size': 14}",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 45,
+  "fields": {
+   "page": 6,
+   "order": 5,
+   "anchor": "dict-setdefault",
+   "name": "setdefault()",
+   "summary": "Түлхүүр байхгүй бол анхдагч утгатай нэмээд, утгыг буцаана.",
+   "signature": "dict.setdefault(key, default=None)",
+   "params_md": "`key` — түлхүүр; `default` — түлхүүр байхгүй үед оноох утга",
+   "returns": "түлхүүрийн (одоогийн эсвэл шинэ) утга",
+   "description_md": "Бүлэглэх, тоолох үед «байхгүй бол хоосон жагсаалт үүсгээд нэм» гэсэн хэв маягийг нэг мөрөөр бичих боломж олгоно.",
+   "note_md": "",
+   "group": "Өөрчлөх"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 45,
+  "fields": {
+   "entry": 45,
+   "order": 0,
+   "code": "groups = {}\nfor name in [\"Анх\", \"Бат\", \"Ариун\", \"Болор\"]:\n    groups.setdefault(name[0], []).append(name)\nprint(groups)\n",
+   "expected_output": "{'А': ['Анх', 'Ариун'], 'Б': ['Бат', 'Болор']}",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 46,
+  "fields": {
+   "page": 6,
+   "order": 6,
+   "anchor": "dict-pop",
+   "name": "pop()",
+   "summary": "Түлхүүрийг устгаж, утгыг нь буцаана.",
+   "signature": "dict.pop(key[, default])",
+   "params_md": "`key` — устгах түлхүүр; `default` — түлхүүр байхгүй үед буцаах утга",
+   "returns": "устгасан утга",
+   "description_md": "`default` өгөөгүй үед түлхүүр байхгүй бол `KeyError` гарна. `del d[key]` нь утгыг буцаахгүй устгана.",
+   "note_md": "",
+   "group": "Устгах ба хуулах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 46,
+  "fields": {
+   "entry": 46,
+   "order": 0,
+   "code": "user = {\"нэр\": \"Нараа\", \"нууц_үг\": \"****\"}\nsecret = user.pop(\"нууц_үг\")\nprint(user)\nprint(user.pop(\"имэйл\", \"байхгүй\"))\n",
+   "expected_output": "{'нэр': 'Нараа'}\nбайхгүй",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 47,
+  "fields": {
+   "page": 6,
+   "order": 7,
+   "anchor": "dict-copy",
+   "name": "copy()",
+   "summary": "Толь бичгийн өнгөц хуулбарыг буцаана.",
+   "signature": "dict.copy()",
+   "params_md": "байхгүй",
+   "returns": "шинэ `dict`",
+   "description_md": "`b = a` нь хуулбар биш — хоёр нэр нэг объектыг заана. [`list.copy()`](/builtins/list#list-copy)-той адил өнгөц хуулбар үүсгэнэ.",
+   "note_md": "",
+   "group": "Устгах ба хуулах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 47,
+  "fields": {
+   "entry": 47,
+   "order": 0,
+   "code": "original = {\"a\": 1}\nclone = original.copy()\nclone[\"b\"] = 2\nprint(original, clone)\n",
+   "expected_output": "{'a': 1} {'a': 1, 'b': 2}",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 48,
+  "fields": {
+   "page": 6,
+   "order": 8,
+   "anchor": "dict-clear",
+   "name": "clear()",
+   "summary": "Бүх хосыг устгана.",
+   "signature": "dict.clear()",
+   "params_md": "байхгүй",
+   "returns": "`None`",
+   "description_md": "Толь бичиг хоосон (`{}`) болно.",
+   "note_md": "",
+   "group": "Устгах ба хуулах"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 48,
+  "fields": {
+   "entry": 48,
+   "order": 0,
+   "code": "cache = {\"x\": 1, \"y\": 2}\ncache.clear()\nprint(cache)\n",
+   "expected_output": "{}",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 7,
+  "fields": {
+   "section": 3,
+   "slug": "classes",
+   "title": "Класс ба объект",
+   "summary": "Python-д class гэж юу вэ, объект (instance) хэрхэн үүсгэх — эхлэгчид зориулсан Монгол тайлбар",
+   "body_md": "**Объект хандлагат программчлал** (object-oriented programming, OOP) нь өгөгдөл болон тэр өгөгдөл дээр ажиллах функцуудыг нэг дор — **объект** болгон — бүлэглэх арга юм.\n\n- **Класс (class)** — загвар, зураг төсөл. Жишээ нь «Оюутан» гэдэг ойлголт.\n- **Объект (object, instance)** — загвараас үүсгэсэн бодит нэг жишээ. Жишээ нь «Сараа» гэдэг нэг оюутан.\n\nТа аль хэдийн объекттой ажиллаж байгаа: `\"сайн уу\"` нь `str` классын объект, `[1, 2]` нь `list` классын объект. `\"сайн уу\".upper()` гэдэг нь тэр объектын method-ийг дуудаж байна.\n\n:::tip Энэ бүлгийн дараалал\n1. **Класс ба объект** (энэ хуудас)\n2. [`__init__` ба атрибут](/oop/init) — объектод өгөгдөл өгөх\n3. [Method](/oop/methods) — объектын үйлдэл\n4. [Удамшил](/oop/inheritance) — классыг өргөтгөх\n5. [Нууцлал ба property](/oop/encapsulation) — өгөгдлийг хамгаалах\n6. [Тусгай method](/oop/special-methods) — `print()`, `==`, `len()`-тэй ажиллуулах\n:::",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 1,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 49,
+  "fields": {
+   "page": 7,
+   "order": 0,
+   "anchor": "oop-class",
+   "name": "class түлхүүр үг",
+   "summary": "Шинэ класс (өөрийн төрөл) тодорхойлно.",
+   "signature": "class ClassName:\n    \"\"\"Тайлбар (заавал биш).\"\"\"\n    # атрибут ба method-ууд",
+   "params_md": "`ClassName` — классын нэр; **CamelCase** буюу үг бүрийг томоор эхлүүлж бичнэ (`Student`, `BankAccount`)",
+   "returns": "—",
+   "description_md": "`class` мөрийн дараах доголтой (4 зай) бүх мөр классын биед хамаарна. Хоосон класс бичих бол `pass` ашиглана. Класс тодорхойлох нь объект **үүсгэхгүй** — зөвхөн загвар гаргана.",
+   "note_md": "",
+   "group": "Класс тодорхойлох"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 49,
+  "fields": {
+   "entry": 49,
+   "order": 0,
+   "code": "class Student:\n    \"\"\"Оюутныг илэрхийлэх класс.\"\"\"\n    pass\n\nprint(Student)\nprint(Student.__doc__)\n",
+   "expected_output": "<class '__main__.Student'>\nОюутныг илэрхийлэх класс.",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 50,
+  "fields": {
+   "page": 7,
+   "order": 1,
+   "anchor": "oop-instance",
+   "name": "Объект (instance) үүсгэх",
+   "summary": "Класс дуудаж шинэ объект үүсгэнэ.",
+   "signature": "variable = ClassName(arguments)",
+   "params_md": "`arguments` — классын `__init__`-д дамжуулах утгууд ([`__init__`](init.md))",
+   "returns": "шинэ объект",
+   "description_md": "Нэг классаас хүссэн хэмжээгээр объект үүсгэж болно. Объект бүр тусдаа — нэгийг нь өөрчлөхөд нөгөө нь өөрчлөгдөхгүй. Объектод цэг (`.`) тавьж атрибут, method-д хандана.",
+   "note_md": "Объектод атрибутыг ингэж гаднаас нь нэмэх нь ажилладаг ч зөв хэв маяг биш. Атрибутыг [`__init__`](/oop/init) дотор тодорхойлно.",
+   "group": "Объект үүсгэх"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 50,
+  "fields": {
+   "entry": 50,
+   "order": 0,
+   "code": "class Student:\n    pass\n\na = Student()\nb = Student()\na.name = \"Сараа\"\nb.name = \"Тэмүүжин\"\nprint(a.name, b.name)\nprint(a is b)\nprint(isinstance(a, Student))\n",
+   "expected_output": "Сараа Тэмүүжин\nFalse\nTrue",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 51,
+  "fields": {
+   "page": 7,
+   "order": 2,
+   "anchor": "oop-type",
+   "name": "type() ба объектын класс",
+   "summary": "Объект ямар классаас үүссэнийг мэдэх.",
+   "signature": "type(obj)\nobj.__class__.__name__",
+   "params_md": "`obj` — объект",
+   "returns": "класс / классын нэр (`str`)",
+   "description_md": "Built-in төрлүүд ч мөн класс гэдгийг харуулна. Python-д бүх утга объект юм.",
+   "note_md": "",
+   "group": "Объект үүсгэх"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 51,
+  "fields": {
+   "entry": 51,
+   "order": 0,
+   "code": "class Car:\n    pass\n\nmy_car = Car()\nprint(type(my_car).__name__)\nprint(type(\"текст\").__name__, type(3).__name__)\n",
+   "expected_output": "Car\nstr int",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 8,
+  "fields": {
+   "section": 3,
+   "slug": "init",
+   "title": "__init__ ба атрибут",
+   "summary": "Python-ийн __init__ method, self, объектын болон классын атрибутын Монгол тайлбар, жишээ",
+   "body_md": "Объект үүсэх мөчид түүнд анхны өгөгдлийг (атрибут) өгөх ажлыг `__init__` method гүйцэтгэнэ. Үүнийг заримдаа **байгуулагч** (constructor) гэж нэрлэдэг.",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 2,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 52,
+  "fields": {
+   "page": 8,
+   "order": 0,
+   "anchor": "oop-init",
+   "name": "__init__()",
+   "summary": "Шинэ объект үүсэх үед автоматаар дуудагдана.",
+   "signature": "class ClassName:\n    def __init__(self, param1, param2=default):\n        self.attribute = param1",
+   "params_md": "`self` — шинээр үүсэж буй объект (Python автоматаар дамжуулна); бусад параметр — объект үүсгэхэд өгөх утгууд",
+   "returns": "заавал `None` (юу ч `return` хийхгүй)",
+   "description_md": "`Student(\"Сараа\", 20)` гэж дуудахад Python эхлээд хоосон объект үүсгэж, дараа нь `__init__(шинэ_объект, \"Сараа\", 20)` гэж дуудна. `self.name = name` мөр нь объект дотор `name` атрибут үүсгэнэ. Нэрний хоёр талд **хоёр** доогуур зураас (`__`) байна.",
+   "note_md": "`def __init__(name, age)` гэж `self`-ийг мартвал `TypeError: ... takes 2 positional arguments but 3 were given` гарна. Эхний параметр үргэлж `self`.",
+   "group": "Байгуулагч"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 52,
+  "fields": {
+   "entry": 52,
+   "order": 0,
+   "code": "class Student:\n    def __init__(self, name, age, major=\"МТ\"):\n        self.name = name\n        self.age = age\n        self.major = major\n\ns1 = Student(\"Сараа\", 20)\ns2 = Student(\"Бат\", 21, \"Эдийн засаг\")\nprint(s1.name, s1.age, s1.major)\nprint(s2.name, s2.major)\n",
+   "expected_output": "Сараа 20 МТ\nБат Эдийн засаг",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 53,
+  "fields": {
+   "page": 8,
+   "order": 1,
+   "anchor": "oop-instance-attr",
+   "name": "Объектын атрибут",
+   "summary": "Объект бүрт тусдаа хадгалагдах өгөгдөл.",
+   "signature": "self.attribute = value      # класс дотор\nobj.attribute               # гаднаас унших\nobj.attribute = new_value   # гаднаас өөрчлөх",
+   "params_md": "`attribute` — атрибутын нэр (жижиг үсэг, `snake_case`)",
+   "returns": "атрибутын утга",
+   "description_md": "`self.`-ээр үүсгэсэн атрибут тухайн объектод л хамаарна. Нэг объектын атрибутыг өөрчлөхөд бусад объект нөлөөлөгдөхгүй. Байхгүй атрибутад хандвал `AttributeError` гарна.",
+   "note_md": "",
+   "group": "Атрибутын төрөл"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 53,
+  "fields": {
+   "entry": 53,
+   "order": 0,
+   "code": "class Account:\n    def __init__(self, owner, balance=0):\n        self.owner = owner\n        self.balance = balance\n\na = Account(\"Дулмаа\", 50000)\nb = Account(\"Ганбат\")\na.balance += 10000\nprint(a.owner, a.balance)\nprint(b.owner, b.balance)\n",
+   "expected_output": "Дулмаа 60000\nГанбат 0",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 54,
+  "fields": {
+   "page": 8,
+   "order": 2,
+   "anchor": "oop-class-attr",
+   "name": "Классын атрибут",
+   "summary": "Тухайн классын бүх объект хуваалцах өгөгдөл.",
+   "signature": "class ClassName:\n    class_attribute = value",
+   "params_md": "`class_attribute` — `def`-ийн гадна, классын биед шууд бичсэн хувьсагч",
+   "returns": "—",
+   "description_md": "Бүх объектод ижил байх утга (тогтмол, тоолуур) хадгалахад хэрэглэнэ. `ClassName.attr` эсвэл `self.attr`-аар уншиж болно, харин **өөрчлөхдөө** `ClassName.attr = ...` гэж бичнэ.",
+   "note_md": "Классын атрибутад жагсаалт гэх мэт өөрчлөгддөг утга оноовол бүх объект **нэг** жагсаалтыг хуваалцана. Объект бүрт тусдаа жагсаалт хэрэгтэй бол `__init__` дотор `self.items = []` гэж үүсгэнэ.",
+   "group": "Атрибутын төрөл"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 54,
+  "fields": {
+   "entry": 54,
+   "order": 0,
+   "code": "class Student:\n    school = \"Коосэн\"\n    count = 0\n\n    def __init__(self, name):\n        self.name = name\n        Student.count += 1\n\na = Student(\"Сараа\")\nb = Student(\"Бат\")\nprint(a.school, b.school)\nprint(Student.count)\n",
+   "expected_output": "Коосэн Коосэн\n2",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 9,
+  "fields": {
+   "section": 3,
+   "slug": "methods",
+   "title": "Method",
+   "summary": "Python-ийн объектын method, self, @classmethod, @staticmethod-ийн Монгол тайлбар, жишээ",
+   "body_md": "**Method** гэдэг нь класс дотор тодорхойлсон функц юм. Атрибут нь объект «юу мэддэг»-ийг, method нь объект «юу хийж чаддаг»-ийг илэрхийлнэ.",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 3,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 55,
+  "fields": {
+   "page": 9,
+   "order": 0,
+   "anchor": "oop-method",
+   "name": "Method ба self",
+   "summary": "Тухайн объектын өгөгдөл дээр ажиллах функц.",
+   "signature": "class ClassName:\n    def method_name(self, params):\n        ...\n\nobj.method_name(arguments)",
+   "params_md": "`self` — method-ийг дуудсан объект; бусад — ердийн параметр",
+   "returns": "`return`-оор буцаасан утга (байхгүй бол `None`)",
+   "description_md": "`acc.deposit(5000)` гэж дуудахад Python үүнийг `Account.deposit(acc, 5000)` болгож ажиллуулна — `self` нь `acc` болно. Тиймээс method дотор `self.balance`-аар тухайн объектын атрибутад хандана. Method өөр method-оо `self.other()` гэж дуудна.",
+   "note_md": "",
+   "group": "Объектын method"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 55,
+  "fields": {
+   "entry": 55,
+   "order": 0,
+   "code": "class Account:\n    def __init__(self, owner, balance=0):\n        self.owner = owner\n        self.balance = balance\n\n    def deposit(self, amount):\n        self.balance += amount\n        return self.balance\n\n    def withdraw(self, amount):\n        if amount > self.balance:\n            return \"Үлдэгдэл хүрэлцэхгүй\"\n        self.balance -= amount\n        return self.balance\n\nacc = Account(\"Номин\", 20000)\nprint(acc.deposit(5000))\nprint(acc.withdraw(100000))\nprint(acc.withdraw(15000))\n",
+   "expected_output": "25000\nҮлдэгдэл хүрэлцэхгүй\n10000",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 56,
+  "fields": {
+   "page": 9,
+   "order": 1,
+   "anchor": "oop-classmethod",
+   "name": "@classmethod",
+   "summary": "Объект биш, **классыг** эхний параметрээр авдаг method.",
+   "signature": "class ClassName:\n    @classmethod\n    def method_name(cls, params):\n        return cls(...)",
+   "params_md": "`cls` — класс өөрөө (тохиролцоогоор `cls` гэж нэрлэнэ)",
+   "returns": "ихэвчлэн шинэ объект",
+   "description_md": "Объект үүсгэх өөр арга (жишээ нь текстээс объект үүсгэх) бичихэд хамгийн их хэрэглэгдэнэ. `cls` ашигладаг тул удамшсан классад ч зөв ажиллана.",
+   "note_md": "",
+   "group": "Классын түвшний method"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 56,
+  "fields": {
+   "entry": 56,
+   "order": 0,
+   "code": "class Student:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    @classmethod\n    def from_text(cls, text):\n        name, age = text.split(\",\")\n        return cls(name, int(age))\n\ns = Student.from_text(\"Энхжин,19\")\nprint(s.name, s.age + 1)\n",
+   "expected_output": "Энхжин 20",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 57,
+  "fields": {
+   "page": 9,
+   "order": 2,
+   "anchor": "oop-staticmethod",
+   "name": "@staticmethod",
+   "summary": "`self`, `cls`-гүй, класст бүлэглэсэн энгийн функц.",
+   "signature": "class ClassName:\n    @staticmethod\n    def function_name(params):\n        ...",
+   "params_md": "зөвхөн ердийн параметрүүд",
+   "returns": "функцийн үр дүн",
+   "description_md": "Объект, классын өгөгдөл хэрэглэдэггүй ч утгын хувьд тухайн класст хамаарах туслах функцийг бичнэ. Класс эсвэл объектоос дуудаж болно.\n\n:::tip Аль нь хэрэгтэй вэ?\n| Хэрэгцээ | Сонголт |\n|---|---|\n| Объектын атрибут унших, өөрчлөх | ердийн method (`self`) |\n| Объект үүсгэх өөр арга | `@classmethod` (`cls`) |\n| Объект, класс хэрэглэдэггүй туслах функц | `@staticmethod` |\n:::",
+   "note_md": "",
+   "group": "Классын түвшний method"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 57,
+  "fields": {
+   "entry": 57,
+   "order": 0,
+   "code": "class Temperature:\n    @staticmethod\n    def c_to_f(celsius):\n        return celsius * 9 / 5 + 32\n\nprint(Temperature.c_to_f(-40))\nprint(Temperature.c_to_f(25))\n",
+   "expected_output": "-40.0\n77.0",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 10,
+  "fields": {
+   "section": 3,
+   "slug": "inheritance",
+   "title": "Удамшил (inheritance)",
+   "summary": "Python-ийн удамшил (inheritance), method дарж бичих (override), super()-ийн Монгол тайлбар, жишээ",
+   "body_md": "**Удамшил** нь байгаа классын атрибут, method-ийг өвлөн авч, шинэ класс үүсгэх арга юм. Ингэснээр ижил кодыг давтан бичихгүй.\n\n- **Эх класс** (parent, base class) — өвлүүлж буй класс. Жишээ: `Animal`\n- **Хүү класс** (child, subclass) — өвлөн авч буй класс. Жишээ: `Dog`, `Cat`\n\n«Нохой бол амьтан» гэх мэт **«... бол ...»** гэсэн харьцаа байвал удамшил тохирно.",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 4,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 58,
+  "fields": {
+   "page": 10,
+   "order": 0,
+   "anchor": "oop-inheritance",
+   "name": "Удамшсан класс үүсгэх",
+   "summary": "Эх классаас удамшсан шинэ класс тодорхойлно.",
+   "signature": "class ChildClass(ParentClass):\n    ...",
+   "params_md": "`ParentClass` — өвлөх эх класс",
+   "returns": "—",
+   "description_md": "Хүү класс нь эх классын бүх method, атрибутыг автоматаар авна. Хүү класст шинэ method нэмж болно. Python-д бүх класс эцэстээ `object` классаас удамшдаг.",
+   "note_md": "",
+   "group": "Удамшлын үндэс"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 58,
+  "fields": {
+   "entry": 58,
+   "order": 0,
+   "code": "class Animal:\n    def __init__(self, name):\n        self.name = name\n\n    def eat(self):\n        return f\"{self.name} хооллож байна\"\n\nclass Dog(Animal):\n    def fetch(self):\n        return f\"{self.name} бөмбөг авчирлаа\"\n\nd = Dog(\"Хотгор\")\nprint(d.eat())\nprint(d.fetch())\nprint(isinstance(d, Animal))\n",
+   "expected_output": "Хотгор хооллож байна\nХотгор бөмбөг авчирлаа\nTrue",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 59,
+  "fields": {
+   "page": 10,
+   "order": 1,
+   "anchor": "oop-override",
+   "name": "Method дарж бичих (override)",
+   "summary": "Эх классын method-ийг хүү класст өөрөөр тодорхойлно.",
+   "signature": "class ChildClass(ParentClass):\n    def same_method_name(self):\n        ...  # шинэ хэрэгжүүлэлт",
+   "params_md": "эх классын method-тэй ижил нэр",
+   "returns": "шинэ хэрэгжүүлэлтийн үр дүн",
+   "description_md": "Method дуудахад Python эхлээд объектын өөрийн класст, олдохгүй бол эх класст хайна. Тиймээс хүү классын method эх классынхаа ижил нэртэй method-ийг «дарна». Нэг нэртэй method өөр өөр класст өөрөөр ажиллахыг **полиморфизм** (polymorphism) гэнэ.",
+   "note_md": "",
+   "group": "Удамшлын үндэс"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 59,
+  "fields": {
+   "entry": 59,
+   "order": 0,
+   "code": "class Animal:\n    def sound(self):\n        return \"...\"\n\nclass Dog(Animal):\n    def sound(self):\n        return \"Хав хав\"\n\nclass Cat(Animal):\n    def sound(self):\n        return \"Мяу\"\n\nfor pet in [Dog(), Cat(), Animal()]:\n    print(type(pet).__name__, pet.sound())\n",
+   "expected_output": "Dog Хав хав\nCat Мяу\nAnimal ...",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 60,
+  "fields": {
+   "page": 10,
+   "order": 2,
+   "anchor": "oop-super",
+   "name": "super()",
+   "summary": "Эх классын method-ийг хүү классаас дуудна.",
+   "signature": "super().method_name(arguments)",
+   "params_md": "эх классын method-д дамжуулах утгууд",
+   "returns": "эх классын method-ийн үр дүн",
+   "description_md": "Хүү класст `__init__` бичвэл эх классын `__init__` автоматаар дуудагдахгүй. `super().__init__(...)` гэж дуудаж эх классын атрибутуудыг үүсгээд, дараа нь хүү классын нэмэлт атрибутыг үүсгэнэ.",
+   "note_md": "`super().__init__(name)`-ийг мартвал `s.name`-д хандахад `AttributeError` гарна.",
+   "group": "Удамшлын үндэс"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 60,
+  "fields": {
+   "entry": 60,
+   "order": 0,
+   "code": "class Person:\n    def __init__(self, name):\n        self.name = name\n\n    def intro(self):\n        return f\"Намайг {self.name} гэдэг.\"\n\nclass Student(Person):\n    def __init__(self, name, school):\n        super().__init__(name)\n        self.school = school\n\n    def intro(self):\n        return super().intro() + f\" {self.school}-д суралцдаг.\"\n\ns = Student(\"Мөнх-Очир\", \"Коосэн\")\nprint(s.intro())\n",
+   "expected_output": "Намайг Мөнх-Очир гэдэг. Коосэн-д суралцдаг.",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 61,
+  "fields": {
+   "page": 10,
+   "order": 3,
+   "anchor": "oop-issubclass",
+   "name": "issubclass()",
+   "summary": "Нэг класс нөгөөгөөсөө удамшсан эсэхийг шалгана.",
+   "signature": "issubclass(class, classinfo)",
+   "params_md": "`class` — шалгах класс; `classinfo` — эх класс эсвэл классуудын tuple",
+   "returns": "`bool`",
+   "description_md": "`isinstance()` нь **объектыг**, `issubclass()` нь **классыг** шалгана. Класс өөрөө өөрийнхөө subclass гэж тооцогдоно.",
+   "note_md": "",
+   "group": "Удамшлын үндэс"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 61,
+  "fields": {
+   "entry": 61,
+   "order": 0,
+   "code": "class Animal: pass\nclass Dog(Animal): pass\n\nprint(issubclass(Dog, Animal))\nprint(issubclass(Animal, Dog))\nprint(issubclass(bool, int))\n",
+   "expected_output": "True\nFalse\nTrue",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 11,
+  "fields": {
+   "section": 3,
+   "slug": "encapsulation",
+   "title": "Нууцлал ба property",
+   "summary": "Python-ийн encapsulation — _ ба __ нэрийн дүрэм, @property, setter-ийн Монгол тайлбар, жишээ",
+   "body_md": "**Нууцлал** (encapsulation) нь объектын дотоод өгөгдлийг гаднаас шууд, буруу өөрчлөгдөхөөс хамгаалж, зөвхөн method-оор дамжуулан хандуулах зарчим юм. Жишээ нь банкны дансны үлдэгдэл сөрөг болох ёсгүй.\n\nPython-д Java шиг `private` түлхүүр үг байхгүй. Оронд нь **нэрийн дүрэм** болон `@property` ашигладаг.",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 5,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 62,
+  "fields": {
+   "page": 11,
+   "order": 0,
+   "anchor": "oop-private",
+   "name": "_ ба __ угтвар",
+   "summary": "Атрибутыг «дотоод хэрэглээнийх» гэж тэмдэглэнэ.",
+   "signature": "self._name    # нэг доогуур зураас: дотоод (тохиролцоо)\nself.__name   # хоёр доогуур зураас: нэр солигдоно (name mangling)",
+   "params_md": "атрибутын нэрийн урд `_` эсвэл `__`",
+   "returns": "—",
+   "description_md": "`_balance` гэвэл «гаднаас бүү хөндөөрэй» гэсэн **тохиролцоо** — Python хориглохгүй. `__balance` гэвэл Python нэрийг нь `_ClassName__balance` болгож өөрчилдөг тул гаднаас `obj.__balance` гэж хандахад `AttributeError` гарна.",
+   "note_md": "",
+   "group": "Нэрийн дүрэм"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 62,
+  "fields": {
+   "entry": 62,
+   "order": 0,
+   "code": "class Account:\n    def __init__(self, balance):\n        self._owner = \"Оюу\"\n        self.__balance = balance\n\n    def balance(self):\n        return self.__balance\n\nacc = Account(1000)\nprint(acc._owner)\nprint(acc.balance())\nprint(hasattr(acc, \"__balance\"))\n",
+   "expected_output": "Оюу\n1000\nFalse",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 63,
+  "fields": {
+   "page": 11,
+   "order": 1,
+   "anchor": "oop-property",
+   "name": "@property",
+   "summary": "Method-ийг атрибут шиг уншдаг болгоно.",
+   "signature": "class ClassName:\n    @property\n    def name(self):\n        return self._name",
+   "params_md": "`self`",
+   "returns": "уншигдах утга",
+   "description_md": "`obj.name()` биш `obj.name` гэж хаалтгүй уншина. Тооцоолж гаргадаг утга (жишээ нь нас, талбай) эсвэл зөвхөн уншигдах атрибут хийхэд тохиромжтой. Setter бичээгүй бол утга оноох үед `AttributeError` гарна.",
+   "note_md": "",
+   "group": "Property"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 63,
+  "fields": {
+   "entry": 63,
+   "order": 0,
+   "code": "class Rectangle:\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n\n    @property\n    def area(self):\n        return self.width * self.height\n\nr = Rectangle(4, 5)\nprint(r.area)\nr.width = 10\nprint(r.area)\n",
+   "expected_output": "20\n50",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 64,
+  "fields": {
+   "page": 11,
+   "order": 2,
+   "anchor": "oop-setter",
+   "name": "@name.setter",
+   "summary": "Property-д утга оноох үед шалгалт хийнэ.",
+   "signature": "class ClassName:\n    @property\n    def name(self):\n        return self._name\n\n    @name.setter\n    def name(self, value):\n        # шалгах\n        self._name = value",
+   "params_md": "`value` — оноох гэж буй утга",
+   "returns": "`None`",
+   "description_md": "`obj.name = утга` гэж бичихэд setter автоматаар дуудагдана. Буруу утгыг `ValueError`-оор татгалзаж, объектын өгөгдлийг зөв төлөвт байлгана. `__init__` дотор ч `self.name = ...` гэж бичвэл setter ажиллана.",
+   "note_md": "",
+   "group": "Property"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 64,
+  "fields": {
+   "entry": 64,
+   "order": 0,
+   "code": "class Student:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    @property\n    def age(self):\n        return self._age\n\n    @age.setter\n    def age(self, value):\n        if value < 0:\n            raise ValueError(\"Нас сөрөг байж болохгүй\")\n        self._age = value\n\ns = Student(\"Хулан\", 18)\ns.age = 19\nprint(s.age)\ntry:\n    s.age = -5\nexcept ValueError as error:\n    print(\"Алдаа:\", error)\n",
+   "expected_output": "19\nАлдаа: Нас сөрөг байж болохгүй",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.page",
+  "pk": 12,
+  "fields": {
+   "section": 3,
+   "slug": "special-methods",
+   "title": "Тусгай method",
+   "summary": "Python-ийн __str__, __repr__, __eq__, __len__, __lt__ зэрэг тусгай (dunder) method-уудын Монгол тайлбар",
+   "body_md": "Хоёр талдаа хоёр доогуур зураастай (`__нэр__`) method-уудыг **тусгай method** (special method, «dunder») гэнэ. Тэдгээрийг өөрөө шууд дуудахгүй — `print()`, `==`, `len()`, `<` зэргийг ашиглахад Python автоматаар дуудна. Ингэснээр өөрийн класс built-in төрөл шиг ажиллана.\n\n| Та бичнэ | Python дуудна |\n|---|---|\n| `print(obj)`, `str(obj)` | `obj.__str__()` |\n| `obj` (консолд), `repr(obj)` | `obj.__repr__()` |\n| `a == b` | `a.__eq__(b)` |\n| `len(obj)` | `obj.__len__()` |\n| `a < b`, `sorted(...)` | `a.__lt__(b)` |",
+   "python_version": "3.13–3.15",
+   "updated": "2026-12-16",
+   "order": 6,
+   "is_published": true
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 65,
+  "fields": {
+   "page": 12,
+   "order": 0,
+   "anchor": "oop-str",
+   "name": "__str__()",
+   "summary": "`print()` болон `str()`-д харагдах ойлгомжтой текстийг буцаана.",
+   "signature": "def __str__(self):\n    return \"хэрэглэгчид харагдах текст\"",
+   "params_md": "`self`",
+   "returns": "`str` (заавал)",
+   "description_md": "`__str__` бичээгүй бол `print(obj)` нь `<__main__.Book object at 0x...>` гэх мэт ойлгомжгүй текст харуулна.",
+   "note_md": "",
+   "group": "Текст болгох"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 65,
+  "fields": {
+   "entry": 65,
+   "order": 0,
+   "code": "class Book:\n    def __init__(self, title, author):\n        self.title = title\n        self.author = author\n\n    def __str__(self):\n        return f\"«{self.title}» — {self.author}\"\n\nb = Book(\"Тунгалаг Тамир\", \"Ч.Лодойдамба\")\nprint(b)\n",
+   "expected_output": "«Тунгалаг Тамир» — Ч.Лодойдамба",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 66,
+  "fields": {
+   "page": 12,
+   "order": 1,
+   "anchor": "oop-repr",
+   "name": "__repr__()",
+   "summary": "Хөгжүүлэгчид зориулсан, тодорхой текст дүрслэлийг буцаана.",
+   "signature": "def __repr__(self):\n    return \"ClassName(arg1, arg2)\"",
+   "params_md": "`self`",
+   "returns": "`str`",
+   "description_md": "Жагсаалт доторх объект, консол, алдаа засах үед `__repr__` харагдана. Боломжтой бол объектыг дахин үүсгэх кодтой адил текст буцаана. `__str__` байхгүй үед `print()` ч `__repr__`-ийг ашиглана.",
+   "note_md": "",
+   "group": "Текст болгох"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 66,
+  "fields": {
+   "entry": 66,
+   "order": 0,
+   "code": "class Point:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n\n    def __repr__(self):\n        return f\"Point({self.x}, {self.y})\"\n\npoints = [Point(1, 2), Point(3, 4)]\nprint(points)\n",
+   "expected_output": "[Point(1, 2), Point(3, 4)]",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 67,
+  "fields": {
+   "page": 12,
+   "order": 2,
+   "anchor": "oop-eq",
+   "name": "__eq__()",
+   "summary": "`==` операторын утгыг тодорхойлно.",
+   "signature": "def __eq__(self, other):\n    return ...  # True эсвэл False",
+   "params_md": "`other` — харьцуулж буй нөгөө объект",
+   "returns": "`bool` (эсвэл `NotImplemented`)",
+   "description_md": "`__eq__` бичээгүй бол `==` нь хоёр объект **яг нэг объект** мөн эсэхийг шалгана. `__eq__`-ээр атрибутуудыг нь харьцуулж болно. Өөр төрлийн объекттой харьцуулахад `NotImplemented` буцаавал Python зөвөөр шийднэ.",
+   "note_md": "",
+   "group": "Харьцуулах ба хэмжих"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 67,
+  "fields": {
+   "entry": 67,
+   "order": 0,
+   "code": "class Point:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n\n    def __eq__(self, other):\n        if not isinstance(other, Point):\n            return NotImplemented\n        return self.x == other.x and self.y == other.y\n\nprint(Point(1, 2) == Point(1, 2))\nprint(Point(1, 2) == Point(2, 1))\nprint(Point(1, 2) == \"текст\")\n",
+   "expected_output": "True\nFalse\nFalse",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 68,
+  "fields": {
+   "page": 12,
+   "order": 3,
+   "anchor": "oop-len",
+   "name": "__len__()",
+   "summary": "`len()` функцид хариулна.",
+   "signature": "def __len__(self):\n    return integer",
+   "params_md": "`self`",
+   "returns": "сөрөг биш `int`",
+   "description_md": "Цуглуулга маягийн класс (сагс, тоглоомын гар) бичихэд хэрэглэнэ. `__len__` нь 0 буцаавал `if obj:` нөхцөл `False` болно.",
+   "note_md": "",
+   "group": "Харьцуулах ба хэмжих"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 68,
+  "fields": {
+   "entry": 68,
+   "order": 0,
+   "code": "class Cart:\n    def __init__(self):\n        self.items = []\n\n    def add(self, item):\n        self.items.append(item)\n\n    def __len__(self):\n        return len(self.items)\n\ncart = Cart()\nprint(len(cart), bool(cart))\ncart.add(\"ном\")\ncart.add(\"үзэг\")\nprint(len(cart), bool(cart))\n",
+   "expected_output": "0 False\n2 True",
+   "skip_run": false
+  }
+ },
+ {
+  "model": "content.entry",
+  "pk": 69,
+  "fields": {
+   "page": 12,
+   "order": 4,
+   "anchor": "oop-lt",
+   "name": "__lt__()",
+   "summary": "`<` оператор ба эрэмбэлэлтийг тодорхойлно.",
+   "signature": "def __lt__(self, other):\n    return ...  # self нь other-оос бага бол True",
+   "params_md": "`other` — харьцуулж буй объект",
+   "returns": "`bool`",
+   "description_md": "`sorted()` болон `list.sort()` нь элементүүдийг `<`-ээр харьцуулдаг тул `__lt__` бичвэл өөрийн объектуудаа эрэмбэлэх боломжтой болно.",
+   "note_md": "",
+   "group": "Харьцуулах ба хэмжих"
+  }
+ },
+ {
+  "model": "content.example",
+  "pk": 69,
+  "fields": {
+   "entry": 69,
+   "order": 0,
+   "code": "class Student:\n    def __init__(self, name, gpa):\n        self.name = name\n        self.gpa = gpa\n\n    def __lt__(self, other):\n        return self.gpa < other.gpa\n\n    def __repr__(self):\n        return f\"{self.name}({self.gpa})\"\n\ngroup = [Student(\"Ану\", 3.4), Student(\"Бат\", 3.9), Student(\"Гэрэл\", 3.1)]\nprint(sorted(group))\nprint(max(group))\n",
+   "expected_output": "[Гэрэл(3.1), Ану(3.4), Бат(3.9)]\nБат(3.9)",
+   "skip_run": false
+  }
+ }
+]

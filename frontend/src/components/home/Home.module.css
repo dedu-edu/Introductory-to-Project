@@ -1,0 +1,150 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--navy), #1f5a96);
+  color: #fff;
+}
+
+.heroText h1 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  line-height: 1.05;
+  color: #fff;
+}
+
+.heroText p {
+  margin: 0;
+  max-width: 34rem;
+  color: rgb(255 255 255 / 0.88);
+  font-size: 1.05rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.4rem;
+}
+
+.primary,
+.secondary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 1.2rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.primary {
+  background: var(--gold);
+  color: #1b1b1b;
+}
+
+.secondary {
+  border: 2px solid rgb(255 255 255 / 0.7);
+  color: #fff;
+}
+
+.secondary:hover {
+  background: #fff;
+  color: var(--navy);
+}
+
+.sample {
+  margin: 0;
+  padding: 1.2rem 1.3rem;
+  border-radius: 12px;
+  background: rgb(5 15 30 / 0.55);
+  color: #e6edf3;
+  font-family: var(--mono);
+  font-size: 0.92rem;
+  line-height: 1.8;
+  overflow-x: auto;
+}
+
+.kw { color: #e6edf3; }
+.fn { color: #f2c230; }
+.str { color: #a5d6ff; }
+.out { color: #8b949e; }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.75rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stats li {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.stats strong {
+  display: block;
+  color: var(--ink);
+  font-size: 1.7rem;
+  line-height: 1.2;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.9rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.card svg {
+  color: var(--link);
+}
+
+.card strong {
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.card:hover {
+  border-color: var(--gold);
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1.8rem 1.25rem;
+  }
+}
+
+.note {
+  margin-top: 2rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: 10px;
+  background: var(--code-bg);
+  color: var(--muted);
+}
+
+.sample code,
+.sample span {
+  padding: 0;
+  background: none;
+  font-size: inherit;
+}

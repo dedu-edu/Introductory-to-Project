@@ -1,0 +1,203 @@
+/* Python Монгол лавлах — ерөнхий загвар. Компонент бүрийн загвар нь өөрийн .module.css файлд. */
+
+:root {
+  color-scheme: light dark;
+  --navy: #143c66;
+  --gold: #f2c230;
+  --bg: light-dark(#ffffff, #0f1620);
+  --ink: light-dark(#1a1f27, #e6ebf1);
+  --muted: light-dark(#5a6472, #9aa6b4);
+  --line: light-dark(#e3e7ec, #243041);
+  --code-bg: light-dark(#f4f6f9, #161f2b);
+  --link: light-dark(#1f5a96, #7fb4ea);
+  --gold-soft: light-dark(#fff6d6, #2e2a1a);
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, Consolas, monospace;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 76px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.65 var(--sans);
+  overflow-x: clip;
+}
+
+a {
+  color: var(--link);
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+code {
+  padding: 0.1em 0.35em;
+  border-radius: 5px;
+  background: var(--code-bg);
+  font-family: var(--mono);
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+kbd {
+  font-family: var(--mono);
+}
+
+/* Shiki: гэрэл / харанхуй өнгө (CSS хувьсагчаар) */
+.shiki,
+.shiki span {
+  color: var(--shiki-light);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .shiki,
+  :root:not([data-theme="light"]) .shiki span {
+    color: var(--shiki-dark);
+  }
+}
+
+:root[data-theme="dark"] .shiki,
+:root[data-theme="dark"] .shiki span {
+  color: var(--shiki-dark);
+}
+
+/* Агуулгын текст */
+.prose h1 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  line-height: 1.1;
+}
+
+.prose h2 {
+  margin: 2.6rem 0 0.8rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.45rem;
+}
+
+.prose h3 {
+  margin: 1.8rem 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.prose p,
+.prose li {
+  max-width: 70ch;
+}
+
+.prose .lead {
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.table-scroll {
+  margin: 1rem 0;
+  overflow-x: auto;
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+
+.prose th,
+.prose td {
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose th {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* Ерөнхий товч */
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.icon-button:hover {
+  background: var(--code-bg);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0.5rem;
+  z-index: 100;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  background: var(--gold);
+  color: #1b1b1b;
+}
+
+.skip-link:focus {
+  left: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Нүүр хуудасны бүтэц */
+.home {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.75rem 1rem 0;
+}
+
+.home-heading {
+  margin: 2.5rem 0 1rem;
+  font-size: 1.45rem;
+}
+
+.home-tips li {
+  margin: 0.4rem 0;
+}

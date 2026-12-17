@@ -1,0 +1,796 @@
+[
+ {
+  "model": "glossary.term",
+  "pk": 1,
+  "fields": {
+   "term_en": "argument",
+   "term_mn": "аргумент",
+   "definition_mn": "Функц, method дуудахдаа хаалтад дамжуулж буй бодит утга.",
+   "see_also": [
+    35,
+    18
+   ],
+   "pages": [
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 2,
+  "fields": {
+   "term_en": "attribute",
+   "term_mn": "атрибут",
+   "definition_mn": "Объектод хадгалагдах, цэгээр хандах өгөгдөл, жишээ нь student.name.",
+   "see_also": [
+    23,
+    7
+   ],
+   "pages": [
+    11,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 3,
+  "fields": {
+   "term_en": "boolean",
+   "term_mn": "логик утга (bool)",
+   "definition_mn": "Зөвхөн True эсвэл False гэсэн хоёр утгатай төрөл.",
+   "see_also": [
+    46
+   ],
+   "pages": [
+    3
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 4,
+  "fields": {
+   "term_en": "built-in",
+   "term_mn": "суурилагдсан (built-in)",
+   "definition_mn": "Python-д анхнаасаа байдаг, import хийлгүй ашиглах функц, төрөл.",
+   "see_also": [
+    18,
+    46
+   ],
+   "pages": [
+    3
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 5,
+  "fields": {
+   "term_en": "child class",
+   "term_mn": "хүү класс",
+   "definition_mn": "Өөр классаас удамшиж, түүний атрибут, method-ийг өвлөн авсан класс.",
+   "see_also": [
+    36,
+    22
+   ],
+   "pages": [
+    10
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 6,
+  "fields": {
+   "term_en": "class",
+   "term_mn": "класс",
+   "definition_mn": "Ижил төрлийн объектуудын атрибут, method-ийг тодорхойлсон загвар.",
+   "see_also": [
+    31,
+    23
+   ],
+   "pages": [
+    7
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 7,
+  "fields": {
+   "term_en": "class attribute",
+   "term_mn": "классын атрибут",
+   "definition_mn": "Классын биед тодорхойлогдож, бүх объект хуваалцдаг атрибут.",
+   "see_also": [
+    2,
+    6
+   ],
+   "pages": [
+    8
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 8,
+  "fields": {
+   "term_en": "class method",
+   "term_mn": "классын method",
+   "definition_mn": "@classmethod-оор тэмдэглэж, объект биш классыг (cls) эхний параметрээр авдаг method.",
+   "see_also": [
+    42,
+    12
+   ],
+   "pages": [
+    9
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 9,
+  "fields": {
+   "term_en": "comment",
+   "term_mn": "тайлбар (comment)",
+   "definition_mn": "# тэмдгээс хойш бичигдэж, Python-ы үл ойшоох текст.",
+   "see_also": [],
+   "pages": [
+    2
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 10,
+  "fields": {
+   "term_en": "constructor",
+   "term_mn": "байгуулагч",
+   "definition_mn": "Объект үүсэх үед дуудагдаж анхны утгыг өгдөг __init__ method.",
+   "see_also": [
+    23,
+    2
+   ],
+   "pages": [
+    8
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 11,
+  "fields": {
+   "term_en": "copy",
+   "term_mn": "хуулбар",
+   "definition_mn": "Анхны объекттой ижил агуулгатай, тусдаа шинэ объект.",
+   "see_also": [
+    30
+   ],
+   "pages": [
+    5
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 12,
+  "fields": {
+   "term_en": "decorator",
+   "term_mn": "декоратор",
+   "definition_mn": "@ тэмдгээр функц, method-ийн өмнө бичиж түүний ажиллагааг өөрчилдөг функц.",
+   "see_also": [
+    37,
+    8
+   ],
+   "pages": [
+    11,
+    9
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 13,
+  "fields": {
+   "term_en": "default value",
+   "term_mn": "анхдагч утга",
+   "definition_mn": "Аргумент өгөөгүй үед параметрт автоматаар оноогдох утга.",
+   "see_also": [
+    35
+   ],
+   "pages": [
+    8
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 14,
+  "fields": {
+   "term_en": "dictionary",
+   "term_mn": "толь бичиг (dict)",
+   "definition_mn": "Түлхүүр → утга хосуудыг хадгалж, түлхүүрээр хурдан хайдаг төрөл.",
+   "see_also": [
+    27,
+    47
+   ],
+   "pages": [
+    6
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 15,
+  "fields": {
+   "term_en": "element",
+   "term_mn": "элемент",
+   "definition_mn": "Жагсаалт зэрэг цуглуулга доторх нэг утга.",
+   "see_also": [
+    28,
+    21
+   ],
+   "pages": [
+    5
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 16,
+  "fields": {
+   "term_en": "encapsulation",
+   "term_mn": "нууцлал (encapsulation)",
+   "definition_mn": "Объектын дотоод өгөгдлийг гаднаас шууд өөрчлөхөөс хамгаалж, method-оор хандуулах зарчим.",
+   "see_also": [
+    37,
+    2
+   ],
+   "pages": [
+    11
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 17,
+  "fields": {
+   "term_en": "float",
+   "term_mn": "бутархай тоо (float)",
+   "definition_mn": "Таслалтай тоог ойролцоогоор хадгалдаг төрөл, жишээ нь 3.14.",
+   "see_also": [
+    24,
+    46
+   ],
+   "pages": [
+    3
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 18,
+  "fields": {
+   "term_en": "function",
+   "term_mn": "функц",
+   "definition_mn": "Нэр бүхий, дахин дуудаж болох кодын блок; def-ээр тодорхойлно.",
+   "see_also": [
+    29,
+    1,
+    38
+   ],
+   "pages": [
+    3,
+    9
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 19,
+  "fields": {
+   "term_en": "immutable",
+   "term_mn": "өөрчлөгддөггүй (immutable)",
+   "definition_mn": "Үүссэний дараа агуулга нь өөрчлөгдөх боломжгүй объект, жишээ нь str, tuple.",
+   "see_also": [
+    30
+   ],
+   "pages": [
+    4
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 20,
+  "fields": {
+   "term_en": "indentation",
+   "term_mn": "доголт",
+   "definition_mn": "Мөрийн эхний зай; Python-д кодын блокыг 4 зайн доголтоор тодорхойлно.",
+   "see_also": [],
+   "pages": [
+    2
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 21,
+  "fields": {
+   "term_en": "index",
+   "term_mn": "индекс",
+   "definition_mn": "Дараалал доторх элементийн байрлалын дугаар; 0-ээс эхэлнэ.",
+   "see_also": [
+    15,
+    28
+   ],
+   "pages": [
+    5,
+    4
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 22,
+  "fields": {
+   "term_en": "inheritance",
+   "term_mn": "удамшил (inheritance)",
+   "definition_mn": "Байгаа классын атрибут, method-ийг өвлөн авч шинэ класс үүсгэх арга.",
+   "see_also": [
+    36,
+    5,
+    34
+   ],
+   "pages": [
+    10
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 23,
+  "fields": {
+   "term_en": "instance",
+   "term_mn": "объект (instance)",
+   "definition_mn": "Классаас үүсгэсэн бодит нэг объект.",
+   "see_also": [
+    31,
+    6
+   ],
+   "pages": [
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 24,
+  "fields": {
+   "term_en": "integer",
+   "term_mn": "бүхэл тоо (int)",
+   "definition_mn": "Таслалгүй, эерэг эсвэл сөрөг тоо, жишээ нь 42.",
+   "see_also": [
+    17,
+    46
+   ],
+   "pages": [
+    3,
+    2
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 25,
+  "fields": {
+   "term_en": "interpreter",
+   "term_mn": "орчуулагч (interpreter)",
+   "definition_mn": "Python кодыг мөр мөрөөр уншиж ажиллуулдаг программ.",
+   "see_also": [
+    45
+   ],
+   "pages": [
+    1
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 26,
+  "fields": {
+   "term_en": "iterable",
+   "term_mn": "давтагдах объект (iterable)",
+   "definition_mn": "for давталтаар элементүүдийг нэг нэгээр авч болох объект, жишээ нь list, str.",
+   "see_also": [
+    28,
+    43
+   ],
+   "pages": [
+    3
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 27,
+  "fields": {
+   "term_en": "key",
+   "term_mn": "түлхүүр",
+   "definition_mn": "dict дотор утгыг хайхад ашиглах давтагдашгүй нэр.",
+   "see_also": [
+    14,
+    47
+   ],
+   "pages": [
+    6
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 28,
+  "fields": {
+   "term_en": "list",
+   "term_mn": "жагсаалт (list)",
+   "definition_mn": "Олон утгыг дараалалтайгаар хадгалдаг, өөрчлөгддөг төрөл.",
+   "see_also": [
+    15,
+    30
+   ],
+   "pages": [
+    5
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 29,
+  "fields": {
+   "term_en": "method",
+   "term_mn": "method (арга)",
+   "definition_mn": "Объектод харьяалагдах, тухайн объект дээр ажилладаг функц.",
+   "see_also": [
+    18,
+    6
+   ],
+   "pages": [
+    6,
+    5,
+    4,
+    11,
+    7,
+    10,
+    9,
+    12
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 30,
+  "fields": {
+   "term_en": "mutable",
+   "term_mn": "өөрчлөгддөг (mutable)",
+   "definition_mn": "Үүссэний дараа агуулгыг нь өөрчилж болох объект, жишээ нь list, dict.",
+   "see_also": [
+    19,
+    11
+   ],
+   "pages": [
+    6,
+    5
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 31,
+  "fields": {
+   "term_en": "object",
+   "term_mn": "объект",
+   "definition_mn": "Өгөгдөл (атрибут) ба үйлдлийг (method) нэгтгэсэн утга; Python-д бүх утга объект.",
+   "see_also": [
+    6,
+    23
+   ],
+   "pages": [
+    7,
+    12
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 32,
+  "fields": {
+   "term_en": "object-oriented programming",
+   "term_mn": "объект хандлагат программчлал (OOP)",
+   "definition_mn": "Программыг класс, объектын харилцан үйлчлэлээр зохион байгуулах арга.",
+   "see_also": [
+    6,
+    31,
+    22
+   ],
+   "pages": [
+    7
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 33,
+  "fields": {
+   "term_en": "operator",
+   "term_mn": "оператор",
+   "definition_mn": "+, ==, < зэрэг утгууд дээр үйлдэл хийдэг тэмдэг.",
+   "see_also": [
+    41
+   ],
+   "pages": [
+    12
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 34,
+  "fields": {
+   "term_en": "override",
+   "term_mn": "дарж бичих (override)",
+   "definition_mn": "Эх классын method-ийг хүү класст ижил нэрээр дахин тодорхойлох.",
+   "see_also": [
+    22,
+    44
+   ],
+   "pages": [
+    10
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 35,
+  "fields": {
+   "term_en": "parameter",
+   "term_mn": "параметр",
+   "definition_mn": "Функцийн тодорхойлолтод бичигдэж, дуудахад утга хүлээн авах нэр.",
+   "see_also": [
+    1,
+    13
+   ],
+   "pages": [
+    3
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 36,
+  "fields": {
+   "term_en": "parent class",
+   "term_mn": "эх класс",
+   "definition_mn": "Бусад класс удамшиж буй үндсэн класс.",
+   "see_also": [
+    5,
+    22
+   ],
+   "pages": [
+    10
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 37,
+  "fields": {
+   "term_en": "property",
+   "term_mn": "property (шинж)",
+   "definition_mn": "@property-оор тэмдэглэсэн, атрибут шиг уншигддаг method.",
+   "see_also": [
+    40,
+    16
+   ],
+   "pages": [
+    11
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 38,
+  "fields": {
+   "term_en": "return value",
+   "term_mn": "буцаах утга",
+   "definition_mn": "Функц, method ажиллаж дуусаад return-оор өгөх үр дүн; байхгүй бол None.",
+   "see_also": [
+    18
+   ],
+   "pages": [
+    6,
+    3,
+    5,
+    4
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 39,
+  "fields": {
+   "term_en": "self",
+   "term_mn": "self",
+   "definition_mn": "Method-ийн эхний параметр; method-ийг дуудсан объектыг заана.",
+   "see_also": [
+    29,
+    23
+   ],
+   "pages": [
+    8,
+    9
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 40,
+  "fields": {
+   "term_en": "setter",
+   "term_mn": "setter (оноогч)",
+   "definition_mn": "Property-д утга оноох үед дуудагдаж, утгыг шалгадаг method.",
+   "see_also": [
+    37
+   ],
+   "pages": [
+    11
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 41,
+  "fields": {
+   "term_en": "special method",
+   "term_mn": "тусгай method (dunder)",
+   "definition_mn": "__str__, __eq__ гэх мэт хоёр талдаа __ бүхий, Python автоматаар дууддаг method.",
+   "see_also": [
+    33,
+    29
+   ],
+   "pages": [
+    12
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 42,
+  "fields": {
+   "term_en": "static method",
+   "term_mn": "статик method",
+   "definition_mn": "@staticmethod-оор тэмдэглэсэн, self ба cls авдаггүй method.",
+   "see_also": [
+    8,
+    12
+   ],
+   "pages": [
+    9
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 43,
+  "fields": {
+   "term_en": "string",
+   "term_mn": "тэмдэгт мөр (str)",
+   "definition_mn": "Текстийг хадгалдаг, өөрчлөгддөггүй төрөл.",
+   "see_also": [
+    19,
+    46
+   ],
+   "pages": [
+    3,
+    4,
+    2,
+    12
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 44,
+  "fields": {
+   "term_en": "super",
+   "term_mn": "super()",
+   "definition_mn": "Хүү классаас эх классын method-ийг дуудах built-in функц.",
+   "see_also": [
+    22,
+    34
+   ],
+   "pages": [
+    10
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 45,
+  "fields": {
+   "term_en": "terminal",
+   "term_mn": "терминал",
+   "definition_mn": "Команд бичиж программ ажиллуулдаг текст цонх (Command Prompt, Terminal).",
+   "see_also": [
+    25
+   ],
+   "pages": [
+    1
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 46,
+  "fields": {
+   "term_en": "type",
+   "term_mn": "төрөл",
+   "definition_mn": "Утга ямар ангилалд хамаарахыг заах класс, жишээ нь int, str.",
+   "see_also": [
+    6,
+    4
+   ],
+   "pages": [
+    3
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 47,
+  "fields": {
+   "term_en": "value",
+   "term_mn": "утга",
+   "definition_mn": "Хувьсагч, dict-ийн түлхүүрт хадгалагдах өгөгдөл.",
+   "see_also": [
+    27,
+    48
+   ],
+   "pages": [
+    6
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 48,
+  "fields": {
+   "term_en": "variable",
+   "term_mn": "хувьсагч",
+   "definition_mn": "Утгыг нэрээр хадгалж, дараа дахин ашиглах боломж олгодог нэр.",
+   "see_also": [
+    47
+   ],
+   "pages": [
+    2
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 49,
+  "fields": {
+   "term_en": "version",
+   "term_mn": "хувилбар",
+   "definition_mn": "Python-ийн гаргасан дугаартай хэвлэл, жишээ нь 3.13.",
+   "see_also": [
+    25
+   ],
+   "pages": [
+    1
+   ]
+  }
+ }
+]
