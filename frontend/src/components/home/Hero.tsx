@@ -10,14 +10,14 @@ export function Hero() {
       <div className={styles.heroText}>
         <h1>{SITE.name}</h1>
         <p>
-          Python-ийн хамгийн их хэрэглэгддэг method, функц, класс ба OOP-ийг <strong>Монгол хэлээр</strong>, хуулж
-          ажиллуулж болох жишээтэй тайлбарлав. Код, method-ийн нэрийг орчуулаагүй — тайлбар нь Монгол.
+          Python-ийн суурь 12 сэдвийг — тоо, нөхцөл, давталтаас эхлээд файл, тест хүртэл — <strong>Монгол хэлээр</strong>,
+          хуулж ажиллуулж болох жишээтэй тайлбарлав. Код, method-ийн нэрийг орчуулаагүй — тайлбар нь Монгол.
         </p>
         <div className={styles.actions}>
           <Link href="/getting-started" className={styles.primary}>
             Эхлэх
           </Link>
-          <Link href="/builtins/list#list-append" className={styles.secondary}>
+          <Link href="/lists/list#list-append" className={styles.secondary}>
             list.append() жишээ
           </Link>
         </div>

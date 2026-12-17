@@ -13,7 +13,8 @@ from dataclasses import dataclass
 from apps.content.models import Entry, Page
 from apps.glossary.models import Term
 
-ENTRY_SECTIONS = {"builtins", "oop"}
+# "Эхлэх" бүлэг нь заавар (method-гүй); бусад бүх бүлгийн хуудас method / ойлголттой байх ёстой.
+GUIDE_SECTIONS = {"getting-started"}
 
 
 @dataclass(frozen=True)
@@ -33,7 +34,7 @@ def check_all() -> list[Issue]:
             issues.append(Issue(page.path, "FM-01", "гарчиг хоосон"))
         if not page.python_version.strip():
             issues.append(Issue(page.path, "FM-01", "Python хувилбар хоосон"))
-        if page.section.slug in ENTRY_SECTIONS and not page.entries.exists():
+        if page.section.slug not in GUIDE_SECTIONS and not page.entries.exists():
             issues.append(Issue(page.path, "SEC-01", "хуудсанд нэг ч method алга"))
 
     for entry in Entry.objects.select_related("page__section").prefetch_related("examples"):

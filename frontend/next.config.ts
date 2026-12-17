@@ -11,7 +11,16 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // сайт.vercel.app/admin → Render дээрх Django админы нэвтрэх хуудас
   async redirects() {
-    return [{ source: "/admin", destination: `${API_URL}/admin/`, permanent: false }];
+    return [
+      { source: "/admin", destination: `${API_URL}/admin/`, permanent: false },
+      // v2 (3 бүлэгтэй) хуучин хаягууд → шинэ 12 сэдэв. /oop/...-г зориуд дамжуулаагүй:
+      // OOP-ийг дахин нээхэд эдгээр хаяг ажиллах ёстой.
+      { source: "/builtins", destination: "/getting-started", permanent: true },
+      { source: "/builtins/functions", destination: "/numbers/int-float", permanent: true },
+      { source: "/builtins/str", destination: "/strings/str", permanent: true },
+      { source: "/builtins/list", destination: "/lists/list", permanent: true },
+      { source: "/builtins/dict", destination: "/dicts/dict", permanent: true },
+    ];
   },
   async rewrites() {
     return [{ source: "/api/:path*", destination: `${API_URL}/api/:path*` }];

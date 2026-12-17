@@ -11,7 +11,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass
 
 from apps.content.models import Entry, Page
-from apps.glossary.models import Term
+from apps.glossary.models import visible_terms
 
 MIN_QUERY_LENGTH = 2
 MAX_RESULTS = 20
@@ -89,7 +89,7 @@ def search(query: str) -> list[Hit]:
         if score:
             hits.append(Hit("page", page.title, page.section.title, f"/{page.path}", page.summary, score))
 
-    for term in Term.objects.all():
+    for term in visible_terms():
         score = _score(
             [(term.term_en, 45, 30, 20), (term.term_mn, 45, 30, 20), (term.definition_mn, 5, 5, 5)],
             tokens,

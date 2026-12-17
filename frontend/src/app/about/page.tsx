@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Сайтын тухай" };
 
 const FACTS: [string, string][] = [
   ["Хувилбар", "v2.0.0"],
-  ["Хамрах хүрээ", "str, list, dict-ийн method, built-in функц, класс ба OOP"],
+  ["Хамрах хүрээ", "Суурь 12 сэдэв: тоо, нөхцөл, давталт, str, list, dict, set ба tuple, функц, хүснэгт, алдаа, файл ба JSON, тест"],
   ["Шалгасан Python", "3.13–3.15"],
   ["Технологи", "Next.js (React, TypeScript) · Django REST API · PostgreSQL"],
   ["Зохиогч", "Г.Хосбаяр"],
