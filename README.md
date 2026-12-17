@@ -1,6 +1,6 @@
 # Python Монгол лавлах v2 — Next.js + Django + PostgreSQL
 
-Python-ийн `str`, `list`, `dict`-ийн method, built-in функц, класс ба OOP-ийг **Монгол хэлээр**, ажилладаг жишээтэй тайлбарласан вэб сайт. «Төслийн туршилт» хичээлийн V.TK117 төсөл.
+Python-ийн суурь 12 сэдвийг (тоо, нөхцөл, давталт, `str`, `list`, `dict`, `set`/`tuple`, функц, хүснэгт, алдаа, файл/JSON/модуль, тест) **Монгол хэлээр**, ажилладаг жишээтэй тайлбарласан вэб сайт. «Төслийн туршилт» хичээлийн V.TK117 төсөл.
 
 | Давхарга | Технологи | Хавтас |
 |---|---|---|
@@ -33,7 +33,7 @@ backend/
     api/                   serializers.py, views.py, urls.py
     services/              example_runner.py, content_checks.py, markdown_blocks.py
     management/commands/   check_content.py, run_examples.py
-    fixtures/              initial_content.json — анхны агуулга (48 method + OOP 21 хэсэг)
+    fixtures/              initial_content.json — анхны агуулга (12 сэдэв, 114 method / ойлголт; OOP 21 хэсэг нуусан)
     tests/                 test_api.py, test_runner.py, test_checks.py
   apps/glossary/           Нэр томьёо (49) — загвар, API, админ, тест
   apps/search/             Хайлт (Монгол, англи) — services.py, тест
@@ -162,7 +162,7 @@ npm run dev                        # http://localhost:3000
 | Next.js сайт | Vercel (үнэгүй) | `https://<нэр>.vercel.app` |
 
 1. **Supabase:** шинэ төсөл (бүс: Singapore) → **Connect** → **Session pooler**-ийн хаягийг хуулж, `[YOUR-PASSWORD]`-ийг төслийн нууц үгээр солино. Direct connection биш — Render IPv6 дэмждэггүй.
-2. **Render:** New → **Blueprint** → энэ GitHub репо. Асуухад `DATABASE_URL` (Supabase-ийн хаяг), `DJANGO_SUPERUSER_USERNAME`, `DJANGO_SUPERUSER_PASSWORD`, `FRONTEND_URL` (Vercel-ийн хаяг; эхэндээ мэдэхгүй бол дараа нь Environment хэсэгт нэмнэ)-ийг оруулна. Build (`backend/build.sh`) нь хүснэгт үүсгэж, анхны агуулгыг нэг удаа ачаалж, админ хэрэглэгч үүсгэнэ.
+2. **Render:** New → **Blueprint** → энэ GitHub репо. Асуухад `DATABASE_URL` (Supabase-ийн хаяг), `DJANGO_SUPERUSER_USERNAME`, `DJANGO_SUPERUSER_PASSWORD`, `FRONTEND_URL` (Vercel-ийн хаяг; эхэндээ мэдэхгүй бол дараа нь Environment хэсэгт нэмнэ)-ийг оруулна. Build (`backend/build.sh`) нь хүснэгт үүсгэж, анхны агуулгыг нэг удаа ачаалж, админ хэрэглэгч үүсгэнэ. Өгөгдлийн санд хуучин (3 бүлэгтэй) агуулга байвал `upgrade_content` команд түүнийг 12 сэдэвт агуулгаар нэг удаа солино.
 3. **Vercel:** New Project → энэ репо → **Root Directory = `frontend`** → Environment Variable `DJANGO_API_URL = https://<нэр>.onrender.com` → Deploy. Хувьсагчийг өөрчилбөл **Redeploy** хийнэ (`/api` дамжуулалт build үед тогтдог).
 
 Анхаарах:

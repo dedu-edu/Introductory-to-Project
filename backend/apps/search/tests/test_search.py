@@ -12,21 +12,27 @@ class SearchTests(TestCase):
 
     def test_tc06_correct_page_in_top_three(self):
         cases = {
-            "append": "/builtins/list#list-append",
-            "нэмэх": "/builtins/list#",
-            "удамшил": "/oop/inheritance",
-            "inheritance": "/oop/inheritance",
+            "append": "/lists/list#list-append",
+            "нэмэх": "/lists/list#",
+            "давталт": "/loops/for-while",
+            "json": "/files-json/files#json",
+            "олонлог": "/sets-tuples/set-tuple",
         }
         for query, expected in cases.items():
             with self.subTest(query=query):
                 self.assertTrue(any(url.startswith(expected) for url in self.top_urls(query)), self.top_urls(query))
 
     def test_method_name_is_first_result(self):
-        self.assertEqual(self.top_urls("split", 1), ["/builtins/str#str-split"])
-        self.assertEqual(self.top_urls("__init__", 1), ["/oop/init#oop-init"])
+        self.assertEqual(self.top_urls("split", 1), ["/strings/str#str-split"])
+        self.assertEqual(self.top_urls("while", 1), ["/loops/for-while#while-loop"])
+
+    def test_hidden_oop_is_not_searchable(self):
+        for query in ["__init__", "удамшил", "inheritance"]:
+            with self.subTest(query=query):
+                self.assertFalse([u for u in self.top_urls(query, 20) if "oop" in u], self.top_urls(query, 20))
 
     def test_cyrillic_is_case_insensitive(self):
-        self.assertEqual(self.top_urls("УДАМШИЛ"), self.top_urls("удамшил"))
+        self.assertEqual(self.top_urls("ДАВТАЛТ"), self.top_urls("давталт"))
 
     def test_word_stem_matches(self):
         self.assertTrue(self.top_urls("нэм"))

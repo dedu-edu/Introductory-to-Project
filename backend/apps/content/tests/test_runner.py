@@ -53,7 +53,7 @@ class RunExamplesCommandTests(TestCase):
         Example.objects.filter(entry__anchor="list-append").update(code="print(1/0)\n")
         code, out = self.run_command()
         self.assertEqual(code, 1)
-        self.assertIn("builtins/list#list-append", out)
+        self.assertIn("lists/list#list-append", out)
 
     def test_wrong_expected_output_fails(self):
         Example.objects.filter(entry__anchor="abs").update(expected_output="999")

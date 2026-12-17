@@ -11,8 +11,7 @@
     18
    ],
    "pages": [
-    3,
-    4
+    24
    ]
   }
  },
@@ -45,7 +44,7 @@
     46
    ],
    "pages": [
-    3
+    21
    ]
   }
  },
@@ -61,7 +60,8 @@
     46
    ],
    "pages": [
-    3
+    20,
+    22
    ]
   }
  },
@@ -201,6 +201,7 @@
     35
    ],
    "pages": [
+    24,
     8
    ]
   }
@@ -233,7 +234,8 @@
     21
    ],
    "pages": [
-    5
+    5,
+    23
    ]
   }
  },
@@ -265,7 +267,7 @@
     46
    ],
    "pages": [
-    3
+    20
    ]
   }
  },
@@ -282,7 +284,7 @@
     38
    ],
    "pages": [
-    3,
+    24,
     9
    ]
   }
@@ -298,7 +300,8 @@
     30
    ],
    "pages": [
-    4
+    4,
+    23
    ]
   }
  },
@@ -311,7 +314,8 @@
    "definition_mn": "Мөрийн эхний зай; Python-д кодын блокыг 4 зайн доголтоор тодорхойлно.",
    "see_also": [],
    "pages": [
-    2
+    2,
+    21
    ]
   }
  },
@@ -378,7 +382,7 @@
     46
    ],
    "pages": [
-    3,
+    20,
     2
    ]
   }
@@ -410,7 +414,7 @@
     43
    ],
    "pages": [
-    3
+    22
    ]
   }
  },
@@ -531,6 +535,8 @@
     41
    ],
    "pages": [
+    20,
+    21,
     12
    ]
   }
@@ -563,7 +569,7 @@
     13
    ],
    "pages": [
-    3
+    24
    ]
   }
  },
@@ -610,8 +616,8 @@
     18
    ],
    "pages": [
+    24,
     6,
-    3,
     5,
     4
    ]
@@ -693,10 +699,8 @@
     46
    ],
    "pages": [
-    3,
     4,
-    2,
-    12
+    2
    ]
   }
  },
@@ -727,7 +731,8 @@
     25
    ],
    "pages": [
-    1
+    1,
+    28
    ]
   }
  },
@@ -743,7 +748,7 @@
     4
    ],
    "pages": [
-    3
+    20
    ]
   }
  },
@@ -774,7 +779,8 @@
     47
    ],
    "pages": [
-    2
+    2,
+    24
    ]
   }
  },
@@ -790,6 +796,267 @@
    ],
    "pages": [
     1
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 50,
+  "fields": {
+   "term_en": "expression",
+   "term_mn": "илэрхийлэл",
+   "definition_mn": "Python бодоод нэг утга болгодог утга ба операторын хослол, жишээ нь `2 + 3 * 4`.",
+   "see_also": [],
+   "pages": [
+    20
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 51,
+  "fields": {
+   "term_en": "condition",
+   "term_mn": "нөхцөл",
+   "definition_mn": "`True` эсвэл `False` болж бодогддог илэрхийлэл; `if`, `while`-д хэрэглэнэ.",
+   "see_also": [
+    3
+   ],
+   "pages": [
+    21
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 52,
+  "fields": {
+   "term_en": "loop",
+   "term_mn": "давталт",
+   "definition_mn": "Нэг кодын хэсгийг олон удаа ажиллуулах бүтэц: `for`, `while`.",
+   "see_also": [
+    53,
+    26
+   ],
+   "pages": [
+    22,
+    25
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 53,
+  "fields": {
+   "term_en": "nested loop",
+   "term_mn": "давхар давталт",
+   "definition_mn": "Давталт доторх давталт; гаднах давталтын алхам бүрт дотоод нь бүтэн ажиллана.",
+   "see_also": [
+    52
+   ],
+   "pages": [
+    25
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 54,
+  "fields": {
+   "term_en": "slice",
+   "term_mn": "зүсэлт",
+   "definition_mn": "Дарааллын нэг хэсгийг `[эхлэх:дуусах]` хэлбэрээр авах.",
+   "see_also": [
+    21
+   ],
+   "pages": [
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 55,
+  "fields": {
+   "term_en": "tuple",
+   "term_mn": "хос (tuple)",
+   "definition_mn": "Өөрчлөгддөггүй, дараалалтай бүлэг утга: `(47.9, 106.9)`.",
+   "see_also": [
+    19,
+    56
+   ],
+   "pages": [
+    23
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 56,
+  "fields": {
+   "term_en": "set",
+   "term_mn": "олонлог (set)",
+   "definition_mn": "Давхардалгүй, дараалалгүй элементүүдийн цуглуулга: `{1, 2, 3}`.",
+   "see_also": [
+    55
+   ],
+   "pages": [
+    23
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 57,
+  "fields": {
+   "term_en": "scope",
+   "term_mn": "хүрээ (scope)",
+   "definition_mn": "Хувьсагч кодын аль хэсгээс харагдахыг заах муж: функц доторх (local) эсвэл файл даяарх (global).",
+   "see_also": [
+    48
+   ],
+   "pages": [
+    24
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 58,
+  "fields": {
+   "term_en": "list comprehension",
+   "term_mn": "жагсаалтын товч бичиглэл",
+   "definition_mn": "Давталтаар шинэ жагсаалт үүсгэхийг нэг мөрөнд бичих хэлбэр: `[x * 2 for x in nums]`.",
+   "see_also": [
+    28,
+    52
+   ],
+   "pages": [
+    25
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 59,
+  "fields": {
+   "term_en": "exception",
+   "term_mn": "алдаа (exception)",
+   "definition_mn": "Программ ажиллах явцад гарсан алдаа; барихгүй бол программ зогсоно.",
+   "see_also": [
+    64
+   ],
+   "pages": [
+    26,
+    28
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 60,
+  "fields": {
+   "term_en": "module",
+   "term_mn": "модуль",
+   "definition_mn": "`import`-оор ашиглаж болох функц, утга агуулсан Python файл.",
+   "see_also": [],
+   "pages": [
+    27
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 61,
+  "fields": {
+   "term_en": "file",
+   "term_mn": "файл",
+   "definition_mn": "Диск дээр хадгалагдсан өгөгдөл; `open()`-оор уншиж, бичнэ.",
+   "see_also": [
+    63,
+    62
+   ],
+   "pages": [
+    27
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 62,
+  "fields": {
+   "term_en": "json",
+   "term_mn": "JSON",
+   "definition_mn": "Өгөгдлийг `{}` ба `[]`-аар бичдэг, программ хооронд өгөгдөл солилцоход хэрэглэгддэг текстэн формат.",
+   "see_also": [
+    14,
+    61
+   ],
+   "pages": [
+    27
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 63,
+  "fields": {
+   "term_en": "encoding",
+   "term_mn": "кодчилол (encoding)",
+   "definition_mn": "Тэмдэгтийг байт болгох дүрэм; Монгол текстэд `utf-8` ашиглана.",
+   "see_also": [
+    61
+   ],
+   "pages": [
+    27
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 64,
+  "fields": {
+   "term_en": "traceback",
+   "term_mn": "алдааны мөрдлөг (traceback)",
+   "definition_mn": "Алдаа гарахад хэвлэгддэг мэдээлэл: аль файлын аль мөрөнд ямар алдаа гарсныг заана.",
+   "see_also": [
+    59,
+    66
+   ],
+   "pages": [
+    28
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 65,
+  "fields": {
+   "term_en": "test",
+   "term_mn": "тест",
+   "definition_mn": "Кодын хариу зөв эсэхийг автоматаар шалгадаг жижиг код.",
+   "see_also": [
+    66
+   ],
+   "pages": [
+    28
+   ]
+  }
+ },
+ {
+  "model": "glossary.term",
+  "pk": 66,
+  "fields": {
+   "term_en": "debugging",
+   "term_mn": "алдаа засварлах (debugging)",
+   "definition_mn": "Кодын алдааны шалтгааныг олж, засах үйл явц.",
+   "see_also": [
+    64,
+    65
+   ],
+   "pages": [
+    28
    ]
   }
  }
